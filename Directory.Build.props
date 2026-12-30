@@ -1,0 +1,31 @@
+<Project>
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <!-- External projects are outside the solution configuration map. -->
+    <ShouldUnsetParentConfigurationAndPlatform>false</ShouldUnsetParentConfigurationAndPlatform>
+    <SmokeEngineRoot Condition="'$(SmokeEngineRoot)' == ''">../smoke-engine</SmokeEngineRoot>
+    <SmokeProject>$([MSBuild]::NormalizePath('$(MSBuildThisFileDirectory)', '$(SmokeEngineRoot)', 'src', 'Smoke', 'Smoke.csproj'))</SmokeProject>
+    <AnalysisLevel>latest</AnalysisLevel>
+    <Deterministic>true</Deterministic>
+    <ContinuousIntegrationBuild Condition="'$(CI)' == 'true'">true</ContinuousIntegrationBuild>
+    <Features>$(Features);runtime-async=on</Features>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <WarningsAsErrors>$(WarningsAsErrors);IL2026;IL2050;IL2060;IL2070;IL2075;IL2080;IL2090;IL3050</WarningsAsErrors>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(PublishAot)' == 'true'">
+    <OptimizationPreference>Speed</OptimizationPreference>
+    <IlcInstructionSet Condition="'$(RuntimeIdentifier)' == 'win-x64' or '$(RuntimeIdentifier)' == 'linux-x64' or '$(RuntimeIdentifier)' == 'osx-x64'">x86-64-v3</IlcInstructionSet>
+  </PropertyGroup>
+  <!-- Pass through to transitive engine references when building the solution. -->
+  <ItemDefinitionGroup Condition="'$(BuildingSolutionFile)' == 'true'">
+    <ProjectReference>
+      <AdditionalProperties>ShouldUnsetParentConfigurationAndPlatform=false</AdditionalProperties>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <Target Name="CheckSmokeCheckout" BeforeTargets="_GenerateRestoreProjectPathWalk;PrepareForBuild"
+          Condition="!Exists('$(SmokeProject)')">
+    <Error Text="Smoke Engine checkout missing at $(SmokeProject). Set SmokeEngineRoot or follow README.md." />
+  </Target>
+</Project>
