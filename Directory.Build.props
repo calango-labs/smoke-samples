@@ -7,6 +7,7 @@
     <ShouldUnsetParentConfigurationAndPlatform>false</ShouldUnsetParentConfigurationAndPlatform>
     <SmokeEngineRoot Condition="'$(SmokeEngineRoot)' == ''">../smoke-engine</SmokeEngineRoot>
     <SmokeProject>$([MSBuild]::NormalizePath('$(MSBuildThisFileDirectory)', '$(SmokeEngineRoot)', 'src', 'Smoke', 'Smoke.csproj'))</SmokeProject>
+    <SmokeAuthoringProject>$([MSBuild]::NormalizePath('$(MSBuildThisFileDirectory)', '$(SmokeEngineRoot)', 'src', 'Smoke.Assets.Authoring', 'Smoke.Assets.Authoring.csproj'))</SmokeAuthoringProject>
     <AnalysisLevel>latest</AnalysisLevel>
     <Deterministic>true</Deterministic>
     <ContinuousIntegrationBuild Condition="'$(CI)' == 'true'">true</ContinuousIntegrationBuild>

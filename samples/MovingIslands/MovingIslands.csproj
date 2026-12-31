@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <IsAotCompatible>true</IsAotCompatible>
+    <PublishAot>true</PublishAot>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="$(SmokeProject)" />
+    <!-- Reads the skinned character from its GLB. The level itself is cooked and needs no importer. -->
+    <ProjectReference Include="$(SmokeAuthoringProject)" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Assets/player.glb;Assets/world/**" CopyToOutputDirectory="PreserveNewest" />
+    <InternalsVisibleTo Include="Smoke.Samples.Tests" />
+  </ItemGroup>
+</Project>
