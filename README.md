@@ -1,12 +1,13 @@
 # Smoke Samples
 
-Official C# examples for [Smoke Engine](https://github.com/calango-labs/smoke-engine). Each program builds a small 3D scene from primitives and runs without an editor or downloaded art.
+Official C# examples for [Smoke Engine](https://github.com/calango-labs/smoke-engine). Each program is a small 3D scene that runs without an editor or downloaded art.
 
 ## Sample gallery
 
 | Example | What to look for |
 | --- | --- |
 | [Beacon Run](samples/BeaconRun/README.md) | Fly through three targets with a follow camera and progress HUD. |
+| [Moving Islands](samples/MovingIslands/README.md) | Finish a low poly course with moving platforms, a double jump and an animated character. The level and character are GLB files. |
 | [Third Person](samples/ThirdPerson/README.md) | Walk a physics course with a collision-aware camera, crouching and landing effects. |
 
 ## Requirements
@@ -38,6 +39,7 @@ Close one window before launching the next.
 ```powershell
 dotnet run --project samples/BeaconRun -c Release
 dotnet run --project samples/ThirdPerson -c Release
+dotnet run --project samples/MovingIslands -c Release
 ```
 
 ## Use a local engine checkout

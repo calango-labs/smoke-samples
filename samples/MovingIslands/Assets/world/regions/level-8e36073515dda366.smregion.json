@@ -1,0 +1,5236 @@
+{
+  "version": 1,
+  "regionId": "level",
+  "regionHash": "8e36073515dda366",
+  "boundsMin": {
+    "x": -160,
+    "y": -7.5,
+    "z": -190.00002
+  },
+  "boundsMax": {
+    "x": 160.00005,
+    "y": 10.6,
+    "z": 130
+  },
+  "entities": [
+    {
+      "semanticId": "water",
+      "localKey": "local:level:water#0",
+      "name": "water",
+      "parentIndex": null,
+      "sourceNodeIndex": 0,
+      "localPosition": {
+        "x": 0,
+        "y": -7,
+        "z": -30
+      },
+      "localRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "localScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "worldPosition": {
+        "x": 0,
+        "y": -7,
+        "z": -30
+      },
+      "worldRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "worldScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "worldBoundsMin": {
+        "x": -160,
+        "y": -7.5,
+        "z": -190.00002
+      },
+      "worldBoundsMax": {
+        "x": 160.00005,
+        "y": -7,
+        "z": 130
+      },
+      "assetHash": "dc2b4b1b8c977c6f",
+      "meshName": "Water",
+      "materialNames": [
+        "Water"
+      ],
+      "collider": null,
+      "isWalkable": false,
+      "hasCollision": false,
+      "role": null,
+      "interaction": null,
+      "targetRegion": null,
+      "targetPortal": null,
+      "extras": [
+        {
+          "key": "semanticId",
+          "kind": "string",
+          "stringValue": "water",
+          "numberValue": null,
+          "booleanValue": null,
+          "vector3Value": null
+        }
+      ],
+      "effectiveId": "water"
+    },
+    {
+      "semanticId": "rules",
+      "localKey": "local:level:rules#1",
+      "name": "rules",
+      "parentIndex": null,
+      "sourceNodeIndex": 1,
+      "localPosition": {
+        "x": 0,
+        "y": -5,
+        "z": 0
+      },
+      "localRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "localScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "worldPosition": {
+        "x": 0,
+        "y": -5,
+        "z": 0
+      },
+      "worldRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "worldScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "worldBoundsMin": {
+        "x": 0,
+        "y": -5,
+        "z": 0
+      },
+      "worldBoundsMax": {
+        "x": 0,
+        "y": -5,
+        "z": 0
+      },
+      "assetHash": null,
+      "meshName": null,
+      "materialNames": [],
+      "collider": null,
+      "isWalkable": false,
+      "hasCollision": false,
+      "role": null,
+      "interaction": null,
+      "targetRegion": null,
+      "targetPortal": null,
+      "extras": [
+        {
+          "key": "checkpointRadius",
+          "kind": "number",
+          "stringValue": null,
+          "numberValue": 2.5,
+          "booleanValue": null,
+          "vector3Value": null
+        },
+        {
+          "key": "semanticId",
+          "kind": "string",
+          "stringValue": "rules",
+          "numberValue": null,
+          "booleanValue": null,
+          "vector3Value": null
+        }
+      ],
+      "effectiveId": "rules"
+    },
+    {
+      "semanticId": "island.start",
+      "localKey": "local:level:island.start#2",
+      "name": "island.start",
+      "parentIndex": null,
+      "sourceNodeIndex": 2,
+      "localPosition": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "localRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "localScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "worldPosition": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "worldRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "worldScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "worldBoundsMin": {
+        "x": -3.9999998,
+        "y": -3.4,
+        "z": -4.0000005
+      },
+      "worldBoundsMax": {
+        "x": 4.0000014,
+        "y": 0,
+        "z": 3.9999998
+      },
+      "assetHash": "e62cd1658becd84e",
+      "meshName": "island.start",
+      "materialNames": [
+        "Grass",
+        "Rock"
+      ],
+      "collider": {
+        "center": {
+          "x": 8.34465E-07,
+          "y": -1.7,
+          "z": -3.5762787E-07
+        },
+        "size": {
+          "x": 8.000001,
+          "y": 3.4,
+          "z": 8
+        },
+        "orientation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "w": 1,
+          "value": {
+            "isIdentity": true
+          }
+        }
+      },
+      "isWalkable": true,
+      "hasCollision": true,
+      "role": null,
+      "interaction": null,
+      "targetRegion": null,
+      "targetPortal": null,
+      "extras": [
+        {
+          "key": "collision",
+          "kind": "boolean",
+          "stringValue": null,
+          "numberValue": null,
+          "booleanValue": true,
+          "vector3Value": null
+        },
+        {
+          "key": "navWalkable",
+          "kind": "boolean",
+          "stringValue": null,
+          "numberValue": null,
+          "booleanValue": true,
+          "vector3Value": null
+        },
+        {
+          "key": "semanticId",
+          "kind": "string",
+          "stringValue": "island.start",
+          "numberValue": null,
+          "booleanValue": null,
+          "vector3Value": null
+        }
+      ],
+      "effectiveId": "island.start"
+    },
+    {
+      "semanticId": "spawn",
+      "localKey": "local:level:spawn#3",
+      "name": "spawn",
+      "parentIndex": null,
+      "sourceNodeIndex": 3,
+      "localPosition": {
+        "x": 0,
+        "y": 0,
+        "z": 2
+      },
+      "localRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "localScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "worldPosition": {
+        "x": 0,
+        "y": 0,
+        "z": 2
+      },
+      "worldRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "worldScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "worldBoundsMin": {
+        "x": 0,
+        "y": 0,
+        "z": 2
+      },
+      "worldBoundsMax": {
+        "x": 0,
+        "y": 0,
+        "z": 2
+      },
+      "assetHash": null,
+      "meshName": null,
+      "materialNames": [],
+      "collider": null,
+      "isWalkable": false,
+      "hasCollision": false,
+      "role": "spawn",
+      "interaction": null,
+      "targetRegion": null,
+      "targetPortal": null,
+      "extras": [
+        {
+          "key": "role",
+          "kind": "string",
+          "stringValue": "spawn",
+          "numberValue": null,
+          "booleanValue": null,
+          "vector3Value": null
+        },
+        {
+          "key": "semanticId",
+          "kind": "string",
+          "stringValue": "spawn",
+          "numberValue": null,
+          "booleanValue": null,
+          "vector3Value": null
+        }
+      ],
+      "effectiveId": "spawn"
+    },
+    {
+      "semanticId": "platform.ferry",
+      "localKey": "local:level:platform.ferry#4",
+      "name": "platform.ferry",
+      "parentIndex": null,
+      "sourceNodeIndex": 4,
+      "localPosition": {
+        "x": 0,
+        "y": 0,
+        "z": -6.6
+      },
+      "localRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "localScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "worldPosition": {
+        "x": 0,
+        "y": 0,
+        "z": -6.6
+      },
+      "worldRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "worldScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "worldBoundsMin": {
+        "x": -1.4999999,
+        "y": -0.45,
+        "z": -8.1
+      },
+      "worldBoundsMax": {
+        "x": 1.5000004,
+        "y": 0.012,
+        "z": -5.1
+      },
+      "assetHash": "aa3968bbb9338c1b",
+      "meshName": "platform.ferry",
+      "materialNames": [
+        "Rock",
+        "Wood",
+        "Trim"
+      ],
+      "collider": {
+        "center": {
+          "x": 2.3841858E-07,
+          "y": -0.219,
+          "z": -6.6
+        },
+        "size": {
+          "x": 3.0000002,
+          "y": 0.46199998,
+          "z": 3
+        },
+        "orientation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "w": 1,
+          "value": {
+            "isIdentity": true
+          }
+        }
+      },
+      "isWalkable": true,
+      "hasCollision": true,
+      "role": "platform",
+      "interaction": null,
+      "targetRegion": null,
+      "targetPortal": null,
+      "extras": [
+        {
+          "key": "collision",
+          "kind": "boolean",
+          "stringValue": null,
+          "numberValue": null,
+          "booleanValue": true,
+          "vector3Value": null
+        },
+        {
+          "key": "navWalkable",
+          "kind": "boolean",
+          "stringValue": null,
+          "numberValue": null,
+          "booleanValue": true,
+          "vector3Value": null
+        },
+        {
+          "key": "period",
+          "kind": "number",
+          "stringValue": null,
+          "numberValue": 7,
+          "booleanValue": null,
+          "vector3Value": null
+        },
+        {
+          "key": "role",
+          "kind": "string",
+          "stringValue": "platform",
+          "numberValue": null,
+          "booleanValue": null,
+          "vector3Value": null
+        },
+        {
+          "key": "semanticId",
+          "kind": "string",
+          "stringValue": "platform.ferry",
+          "numberValue": null,
+          "booleanValue": null,
+          "vector3Value": null
+        },
+        {
+          "key": "spin",
+          "kind": "number",
+          "stringValue": null,
+          "numberValue": 0,
+          "booleanValue": null,
+          "vector3Value": null
+        },
+        {
+          "key": "travel",
+          "kind": "vector3",
+          "stringValue": null,
+          "numberValue": null,
+          "booleanValue": null,
+          "vector3Value": {
+            "x": 0,
+            "y": 0,
+            "z": -7
+          }
+        }
+      ],
+      "effectiveId": "platform.ferry"
+    },
+    {
+      "semanticId": "gem.1",
+      "localKey": "local:level:gem.1#5",
+      "name": "gem.1",
+      "parentIndex": null,
+      "sourceNodeIndex": 5,
+      "localPosition": {
+        "x": 0,
+        "y": 1,
+        "z": -10
+      },
+      "localRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "localScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "worldPosition": {
+        "x": 0,
+        "y": 1,
+        "z": -10
+      },
+      "worldRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "worldScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "worldBoundsMin": {
+        "x": -0.20784612,
+        "y": 0.68,
+        "z": -10.24
+      },
+      "worldBoundsMax": {
+        "x": 0.20784613,
+        "y": 1.3199999,
+        "z": -9.76
+      },
+      "assetHash": "f08cae2f5cbd2e1e",
+      "meshName": "Gem",
+      "materialNames": [
+        "Gold"
+      ],
+      "collider": null,
+      "isWalkable": false,
+      "hasCollision": false,
+      "role": "gem",
+      "interaction": null,
+      "targetRegion": null,
+      "targetPortal": null,
+      "extras": [
+        {
+          "key": "role",
+          "kind": "string",
+          "stringValue": "gem",
+          "numberValue": null,
+          "booleanValue": null,
+          "vector3Value": null
+        },
+        {
+          "key": "semanticId",
+          "kind": "string",
+          "stringValue": "gem.1",
+          "numberValue": null,
+          "booleanValue": null,
+          "vector3Value": null
+        }
+      ],
+      "effectiveId": "gem.1"
+    },
+    {
+      "semanticId": "island.ledge",
+      "localKey": "local:level:island.ledge#6",
+      "name": "island.ledge",
+      "parentIndex": null,
+      "sourceNodeIndex": 6,
+      "localPosition": {
+        "x": 0,
+        "y": 0,
+        "z": -20
+      },
+      "localRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "localScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "worldPosition": {
+        "x": 0,
+        "y": 0,
+        "z": -20
+      },
+      "worldRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "worldScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "worldBoundsMin": {
+        "x": -3.5,
+        "y": -3.4,
+        "z": -23
+      },
+      "worldBoundsMax": {
+        "x": 3.500001,
+        "y": 0,
+        "z": -17
+      },
+      "assetHash": "3d338666ec954a07",
+      "meshName": "island.ledge",
+      "materialNames": [
+        "Grass",
+        "Rock"
+      ],
+      "collider": {
+        "center": {
+          "x": 4.7683716E-07,
+          "y": -1.7,
+          "z": -20
+        },
+        "size": {
+          "x": 7.000001,
+          "y": 3.4,
+          "z": 6
+        },
+        "orientation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "w": 1,
+          "value": {
+            "isIdentity": true
+          }
+        }
+      },
+      "isWalkable": true,
+      "hasCollision": true,
+      "role": null,
+      "interaction": null,
+      "targetRegion": null,
+      "targetPortal": null,
+      "extras": [
+        {
+          "key": "collision",
+          "kind": "boolean",
+          "stringValue": null,
+          "numberValue": null,
+          "booleanValue": true,
+          "vector3Value": null
+        },
+        {
+          "key": "navWalkable",
+          "kind": "boolean",
+          "stringValue": null,
+          "numberValue": null,
+          "booleanValue": true,
+          "vector3Value": null
+        },
+        {
+          "key": "semanticId",
+          "kind": "string",
+          "stringValue": "island.ledge",
+          "numberValue": null,
+          "booleanValue": null,
+          "vector3Value": null
+        }
+      ],
+      "effectiveId": "island.ledge"
+    },
+    {
+      "semanticId": "checkpoint.1",
+      "localKey": "local:level:checkpoint.1#7",
+      "name": "checkpoint.1",
+      "parentIndex": null,
+      "sourceNodeIndex": 7,
+      "localPosition": {
+        "x": 2.4,
+        "y": 0,
+        "z": -18.4
+      },
+      "localRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "localScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "worldPosition": {
+        "x": 2.4,
+        "y": 0,
+        "z": -18.4
+      },
+      "worldRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "worldScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "worldBoundsMin": {
+        "x": 2.4,
+        "y": 0,
+        "z": -18.4
+      },
+      "worldBoundsMax": {
+        "x": 2.4,
+        "y": 0,
+        "z": -18.4
+      },
+      "assetHash": null,
+      "meshName": null,
+      "materialNames": [],
+      "collider": null,
+      "isWalkable": false,
+      "hasCollision": false,
+      "role": "checkpoint",
+      "interaction": null,
+      "targetRegion": null,
+      "targetPortal": null,
+      "extras": [
+        {
+          "key": "role",
+          "kind": "string",
+          "stringValue": "checkpoint",
+          "numberValue": null,
+          "booleanValue": null,
+          "vector3Value": null
+        },
+        {
+          "key": "semanticId",
+          "kind": "string",
+          "stringValue": "checkpoint.1",
+          "numberValue": null,
+          "booleanValue": null,
+          "vector3Value": null
+        }
+      ],
+      "effectiveId": "checkpoint.1"
+    },
+    {
+      "semanticId": "checkpoint.1.post",
+      "localKey": "local:level:checkpoint.1.post#8",
+      "name": "checkpoint.1.post",
+      "parentIndex": null,
+      "sourceNodeIndex": 8,
+      "localPosition": {
+        "x": 3.1000001,
+        "y": 0,
+        "z": -18.4
+      },
+      "localRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "localScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "worldPosition": {
+        "x": 3.1000001,
+        "y": 0,
+        "z": -18.4
+      },
+      "worldRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "worldScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "worldBoundsMin": {
+        "x": 3.0200002,
+        "y": 0,
+        "z": -18.476084
+      },
+      "worldBoundsMax": {
+        "x": 3.8500004,
+        "y": 1.7,
+        "z": -18.323915
+      },
+      "assetHash": "6d2cfa48f5c3f9f3",
+      "meshName": "Checkpoint",
+      "materialNames": [
+        "Wood",
+        "Trim"
+      ],
+      "collider": null,
+      "isWalkable": false,
+      "hasCollision": false,
+      "role": null,
+      "interaction": null,
+      "targetRegion": null,
+      "targetPortal": null,
+      "extras": [
+        {
+          "key": "semanticId",
+          "kind": "string",
+          "stringValue": "checkpoint.1.post",
+          "numberValue": null,
+          "booleanValue": null,
+          "vector3Value": null
+        }
+      ],
+      "effectiveId": "checkpoint.1.post"
+    },
+    {
+      "semanticId": "gem.2",
+      "localKey": "local:level:gem.2#9",
+      "name": "gem.2",
+      "parentIndex": null,
+      "sourceNodeIndex": 9,
+      "localPosition": {
+        "x": -2,
+        "y": 1,
+        "z": -20
+      },
+      "localRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "localScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "worldPosition": {
+        "x": -2,
+        "y": 1,
+        "z": -20
+      },
+      "worldRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "worldScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "worldBoundsMin": {
+        "x": -2.2078462,
+        "y": 0.68,
+        "z": -20.24
+      },
+      "worldBoundsMax": {
+        "x": -1.7921538,
+        "y": 1.3199999,
+        "z": -19.76
+      },
+      "assetHash": "f08cae2f5cbd2e1e",
+      "meshName": "Gem",
+      "materialNames": [
+        "Gold"
+      ],
+      "collider": null,
+      "isWalkable": false,
+      "hasCollision": false,
+      "role": "gem",
+      "interaction": null,
+      "targetRegion": null,
+      "targetPortal": null,
+      "extras": [
+        {
+          "key": "role",
+          "kind": "string",
+          "stringValue": "gem",
+          "numberValue": null,
+          "booleanValue": null,
+          "vector3Value": null
+        },
+        {
+          "key": "semanticId",
+          "kind": "string",
+          "stringValue": "gem.2",
+          "numberValue": null,
+          "booleanValue": null,
+          "vector3Value": null
+        }
+      ],
+      "effectiveId": "gem.2"
+    },
+    {
+      "semanticId": "island.high",
+      "localKey": "local:level:island.high#10",
+      "name": "island.high",
+      "parentIndex": null,
+      "sourceNodeIndex": 10,
+      "localPosition": {
+        "x": 0,
+        "y": 2.1,
+        "z": -28.5
+      },
+      "localRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "localScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "worldPosition": {
+        "x": 0,
+        "y": 2.1,
+        "z": -28.5
+      },
+      "worldRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "worldScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "worldBoundsMin": {
+        "x": -2.9999998,
+        "y": -1.3000002,
+        "z": -30.75
+      },
+      "worldBoundsMax": {
+        "x": 3.0000007,
+        "y": 2.1,
+        "z": -26.25
+      },
+      "assetHash": "bc3a3edcd8529cdb",
+      "meshName": "island.high",
+      "materialNames": [
+        "Grass",
+        "Rock"
+      ],
+      "collider": {
+        "center": {
+          "x": 4.7683716E-07,
+          "y": 0.39999986,
+          "z": -28.5
+        },
+        "size": {
+          "x": 6.0000005,
+          "y": 3.4,
+          "z": 4.5
+        },
+        "orientation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "w": 1,
+          "value": {
+            "isIdentity": true
+          }
+        }
+      },
+      "isWalkable": true,
+      "hasCollision": true,
+      "role": null,
+      "interaction": null,
+      "targetRegion": null,
+      "targetPortal": null,
+      "extras": [
+        {
+          "key": "collision",
+          "kind": "boolean",
+          "stringValue": null,
+          "numberValue": null,
+          "booleanValue": true,
+          "vector3Value": null
+        },
+        {
+          "key": "navWalkable",
+          "kind": "boolean",
+          "stringValue": null,
+          "numberValue": null,
+          "booleanValue": true,
+          "vector3Value": null
+        },
+        {
+          "key": "semanticId",
+          "kind": "string",
+          "stringValue": "island.high",
+          "numberValue": null,
+          "booleanValue": null,
+          "vector3Value": null
+        }
+      ],
+      "effectiveId": "island.high"
+    },
+    {
+      "semanticId": "gem.3",
+      "localKey": "local:level:gem.3#11",
+      "name": "gem.3",
+      "parentIndex": null,
+      "sourceNodeIndex": 11,
+      "localPosition": {
+        "x": 0,
+        "y": 3.4,
+        "z": -25.2
+      },
+      "localRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "localScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "worldPosition": {
+        "x": 0,
+        "y": 3.4,
+        "z": -25.2
+      },
+      "worldRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "worldScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "worldBoundsMin": {
+        "x": -0.20784612,
+        "y": 3.0800002,
+        "z": -25.44
+      },
+      "worldBoundsMax": {
+        "x": 0.20784613,
+        "y": 3.72,
+        "z": -24.960001
+      },
+      "assetHash": "f08cae2f5cbd2e1e",
+      "meshName": "Gem",
+      "materialNames": [
+        "Gold"
+      ],
+      "collider": null,
+      "isWalkable": false,
+      "hasCollision": false,
+      "role": "gem",
+      "interaction": null,
+      "targetRegion": null,
+      "targetPortal": null,
+      "extras": [
+        {
+          "key": "role",
+          "kind": "string",
+          "stringValue": "gem",
+          "numberValue": null,
+          "booleanValue": null,
+          "vector3Value": null
+        },
+        {
+          "key": "semanticId",
+          "kind": "string",
+          "stringValue": "gem.3",
+          "numberValue": null,
+          "booleanValue": null,
+          "vector3Value": null
+        }
+      ],
+      "effectiveId": "gem.3"
+    },
+    {
+      "semanticId": "platform.lift",
+      "localKey": "local:level:platform.lift#12",
+      "name": "platform.lift",
+      "parentIndex": null,
+      "sourceNodeIndex": 12,
+      "localPosition": {
+        "x": 0,
+        "y": 2.1,
+        "z": -32.6
+      },
+      "localRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "localScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "worldPosition": {
+        "x": 0,
+        "y": 2.1,
+        "z": -32.6
+      },
+      "worldRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "worldScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "worldBoundsMin": {
+        "x": -1.4999999,
+        "y": 1.6499999,
+        "z": -34.1
+      },
+      "worldBoundsMax": {
+        "x": 1.5000004,
+        "y": 2.112,
+        "z": -31.099998
+      },
+      "assetHash": "aa3968bbb9338c1b",
+      "meshName": "platform.lift",
+      "materialNames": [
+        "Rock",
+        "Wood",
+        "Trim"
+      ],
+      "collider": {
+        "center": {
+          "x": 2.3841858E-07,
+          "y": 1.8809999,
+          "z": -32.6
+        },
+        "size": {
+          "x": 3.0000002,
+          "y": 0.46199998,
+          "z": 3
+        },
+        "orientation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "w": 1,
+          "value": {
+            "isIdentity": true
+          }
+        }
+      },
+      "isWalkable": true,
+      "hasCollision": true,
+      "role": "platform",
+      "interaction": null,
+      "targetRegion": null,
+      "targetPortal": null,
+      "extras": [
+        {
+          "key": "collision",
+          "kind": "boolean",
+          "stringValue": null,
+          "numberValue": null,
+          "booleanValue": true,
+          "vector3Value": null
+        },
+        {
+          "key": "navWalkable",
+          "kind": "boolean",
+          "stringValue": null,
+          "numberValue": null,
+          "booleanValue": true,
+          "vector3Value": null
+        },
+        {
+          "key": "period",
+          "kind": "number",
+          "stringValue": null,
+          "numberValue": 8,
+          "booleanValue": null,
+          "vector3Value": null
+        },
+        {
+          "key": "role",
+          "kind": "string",
+          "stringValue": "platform",
+          "numberValue": null,
+          "booleanValue": null,
+          "vector3Value": null
+        },
+        {
+          "key": "semanticId",
+          "kind": "string",
+          "stringValue": "platform.lift",
+          "numberValue": null,
+          "booleanValue": null,
+          "vector3Value": null
+        },
+        {
+          "key": "spin",
+          "kind": "number",
+          "stringValue": null,
+          "numberValue": 0,
+          "booleanValue": null,
+          "vector3Value": null
+        },
+        {
+          "key": "travel",
+          "kind": "vector3",
+          "stringValue": null,
+          "numberValue": null,
+          "booleanValue": null,
+          "vector3Value": {
+            "x": 0,
+            "y": 4.9,
+            "z": 0
+          }
+        }
+      ],
+      "effectiveId": "platform.lift"
+    },
+    {
+      "semanticId": "gem.4",
+      "localKey": "local:level:gem.4#13",
+      "name": "gem.4",
+      "parentIndex": null,
+      "sourceNodeIndex": 13,
+      "localPosition": {
+        "x": 0,
+        "y": 6.2,
+        "z": -32.6
+      },
+      "localRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "localScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "worldPosition": {
+        "x": 0,
+        "y": 6.2,
+        "z": -32.6
+      },
+      "worldRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "worldScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "worldBoundsMin": {
+        "x": -0.20784612,
+        "y": 5.8799996,
+        "z": -32.84
+      },
+      "worldBoundsMax": {
+        "x": 0.20784613,
+        "y": 6.52,
+        "z": -32.359997
+      },
+      "assetHash": "f08cae2f5cbd2e1e",
+      "meshName": "Gem",
+      "materialNames": [
+        "Gold"
+      ],
+      "collider": null,
+      "isWalkable": false,
+      "hasCollision": false,
+      "role": "gem",
+      "interaction": null,
+      "targetRegion": null,
+      "targetPortal": null,
+      "extras": [
+        {
+          "key": "role",
+          "kind": "string",
+          "stringValue": "gem",
+          "numberValue": null,
+          "booleanValue": null,
+          "vector3Value": null
+        },
+        {
+          "key": "semanticId",
+          "kind": "string",
+          "stringValue": "gem.4",
+          "numberValue": null,
+          "booleanValue": null,
+          "vector3Value": null
+        }
+      ],
+      "effectiveId": "gem.4"
+    },
+    {
+      "semanticId": "island.upper",
+      "localKey": "local:level:island.upper#14",
+      "name": "island.upper",
+      "parentIndex": null,
+      "sourceNodeIndex": 14,
+      "localPosition": {
+        "x": 0,
+        "y": 7,
+        "z": -38
+      },
+      "localRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "localScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "worldPosition": {
+        "x": 0,
+        "y": 7,
+        "z": -38
+      },
+      "worldRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "worldScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "worldBoundsMin": {
+        "x": -3.5,
+        "y": 3.6,
+        "z": -41.5
+      },
+      "worldBoundsMax": {
+        "x": 3.500001,
+        "y": 7,
+        "z": -34.5
+      },
+      "assetHash": "c29386c1fec937b0",
+      "meshName": "island.upper",
+      "materialNames": [
+        "Grass",
+        "Rock"
+      ],
+      "collider": {
+        "center": {
+          "x": 4.7683716E-07,
+          "y": 5.3,
+          "z": -38
+        },
+        "size": {
+          "x": 7.000001,
+          "y": 3.4,
+          "z": 7
+        },
+        "orientation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "w": 1,
+          "value": {
+            "isIdentity": true
+          }
+        }
+      },
+      "isWalkable": true,
+      "hasCollision": true,
+      "role": null,
+      "interaction": null,
+      "targetRegion": null,
+      "targetPortal": null,
+      "extras": [
+        {
+          "key": "collision",
+          "kind": "boolean",
+          "stringValue": null,
+          "numberValue": null,
+          "booleanValue": true,
+          "vector3Value": null
+        },
+        {
+          "key": "navWalkable",
+          "kind": "boolean",
+          "stringValue": null,
+          "numberValue": null,
+          "booleanValue": true,
+          "vector3Value": null
+        },
+        {
+          "key": "semanticId",
+          "kind": "string",
+          "stringValue": "island.upper",
+          "numberValue": null,
+          "booleanValue": null,
+          "vector3Value": null
+        }
+      ],
+      "effectiveId": "island.upper"
+    },
+    {
+      "semanticId": "checkpoint.2",
+      "localKey": "local:level:checkpoint.2#15",
+      "name": "checkpoint.2",
+      "parentIndex": null,
+      "sourceNodeIndex": 15,
+      "localPosition": {
+        "x": -2.4,
+        "y": 7,
+        "z": -36.4
+      },
+      "localRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "localScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "worldPosition": {
+        "x": -2.4,
+        "y": 7,
+        "z": -36.4
+      },
+      "worldRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "worldScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "worldBoundsMin": {
+        "x": -2.4,
+        "y": 7,
+        "z": -36.4
+      },
+      "worldBoundsMax": {
+        "x": -2.4,
+        "y": 7,
+        "z": -36.4
+      },
+      "assetHash": null,
+      "meshName": null,
+      "materialNames": [],
+      "collider": null,
+      "isWalkable": false,
+      "hasCollision": false,
+      "role": "checkpoint",
+      "interaction": null,
+      "targetRegion": null,
+      "targetPortal": null,
+      "extras": [
+        {
+          "key": "role",
+          "kind": "string",
+          "stringValue": "checkpoint",
+          "numberValue": null,
+          "booleanValue": null,
+          "vector3Value": null
+        },
+        {
+          "key": "semanticId",
+          "kind": "string",
+          "stringValue": "checkpoint.2",
+          "numberValue": null,
+          "booleanValue": null,
+          "vector3Value": null
+        }
+      ],
+      "effectiveId": "checkpoint.2"
+    },
+    {
+      "semanticId": "checkpoint.2.post",
+      "localKey": "local:level:checkpoint.2.post#16",
+      "name": "checkpoint.2.post",
+      "parentIndex": null,
+      "sourceNodeIndex": 16,
+      "localPosition": {
+        "x": -3.1000001,
+        "y": 7,
+        "z": -36.4
+      },
+      "localRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "localScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "worldPosition": {
+        "x": -3.1000001,
+        "y": 7,
+        "z": -36.4
+      },
+      "worldRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "worldScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "worldBoundsMin": {
+        "x": -3.18,
+        "y": 7,
+        "z": -36.476086
+      },
+      "worldBoundsMax": {
+        "x": -2.35,
+        "y": 8.7,
+        "z": -36.323917
+      },
+      "assetHash": "6d2cfa48f5c3f9f3",
+      "meshName": "Checkpoint",
+      "materialNames": [
+        "Wood",
+        "Trim"
+      ],
+      "collider": null,
+      "isWalkable": false,
+      "hasCollision": false,
+      "role": null,
+      "interaction": null,
+      "targetRegion": null,
+      "targetPortal": null,
+      "extras": [
+        {
+          "key": "semanticId",
+          "kind": "string",
+          "stringValue": "checkpoint.2.post",
+          "numberValue": null,
+          "booleanValue": null,
+          "vector3Value": null
+        }
+      ],
+      "effectiveId": "checkpoint.2.post"
+    },
+    {
+      "semanticId": "platform.disc",
+      "localKey": "local:level:platform.disc#17",
+      "name": "platform.disc",
+      "parentIndex": null,
+      "sourceNodeIndex": 17,
+      "localPosition": {
+        "x": 0,
+        "y": 7,
+        "z": -45.6
+      },
+      "localRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "localScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "worldPosition": {
+        "x": 0,
+        "y": 7,
+        "z": -45.6
+      },
+      "worldRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "worldScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "worldBoundsMin": {
+        "x": -2.5,
+        "y": 6.55,
+        "z": -48.1
+      },
+      "worldBoundsMax": {
+        "x": 2.5000007,
+        "y": 7.012,
+        "z": -43.1
+      },
+      "assetHash": "4bef5fc90c9c07a7",
+      "meshName": "platform.disc",
+      "materialNames": [
+        "Rock",
+        "Wood",
+        "Trim"
+      ],
+      "collider": {
+        "center": {
+          "x": 3.5762787E-07,
+          "y": 6.781,
+          "z": -45.6
+        },
+        "size": {
+          "x": 5.000001,
+          "y": 0.46199998,
+          "z": 5
+        },
+        "orientation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "w": 1,
+          "value": {
+            "isIdentity": true
+          }
+        }
+      },
+      "isWalkable": true,
+      "hasCollision": true,
+      "role": "platform",
+      "interaction": null,
+      "targetRegion": null,
+      "targetPortal": null,
+      "extras": [
+        {
+          "key": "collision",
+          "kind": "boolean",
+          "stringValue": null,
+          "numberValue": null,
+          "booleanValue": true,
+          "vector3Value": null
+        },
+        {
+          "key": "navWalkable",
+          "kind": "boolean",
+          "stringValue": null,
+          "numberValue": null,
+          "booleanValue": true,
+          "vector3Value": null
+        },
+        {
+          "key": "period",
+          "kind": "number",
+          "stringValue": null,
+          "numberValue": 0,
+          "booleanValue": null,
+          "vector3Value": null
+        },
+        {
+          "key": "role",
+          "kind": "string",
+          "stringValue": "platform",
+          "numberValue": null,
+          "booleanValue": null,
+          "vector3Value": null
+        },
+        {
+          "key": "semanticId",
+          "kind": "string",
+          "stringValue": "platform.disc",
+          "numberValue": null,
+          "booleanValue": null,
+          "vector3Value": null
+        },
+        {
+          "key": "spin",
+          "kind": "number",
+          "stringValue": null,
+          "numberValue": 40,
+          "booleanValue": null,
+          "vector3Value": null
+        },
+        {
+          "key": "travel",
+          "kind": "vector3",
+          "stringValue": null,
+          "numberValue": null,
+          "booleanValue": null,
+          "vector3Value": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          }
+        }
+      ],
+      "effectiveId": "platform.disc"
+    },
+    {
+      "semanticId": "gem.5",
+      "localKey": "local:level:gem.5#18",
+      "name": "gem.5",
+      "parentIndex": null,
+      "sourceNodeIndex": 18,
+      "localPosition": {
+        "x": 1.6,
+        "y": 8,
+        "z": -45.6
+      },
+      "localRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "localScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "worldPosition": {
+        "x": 1.6,
+        "y": 8,
+        "z": -45.6
+      },
+      "worldRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "worldScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "worldBoundsMin": {
+        "x": 1.3921539,
+        "y": 7.68,
+        "z": -45.84
+      },
+      "worldBoundsMax": {
+        "x": 1.8078462,
+        "y": 8.32,
+        "z": -45.359997
+      },
+      "assetHash": "f08cae2f5cbd2e1e",
+      "meshName": "Gem",
+      "materialNames": [
+        "Gold"
+      ],
+      "collider": null,
+      "isWalkable": false,
+      "hasCollision": false,
+      "role": "gem",
+      "interaction": null,
+      "targetRegion": null,
+      "targetPortal": null,
+      "extras": [
+        {
+          "key": "role",
+          "kind": "string",
+          "stringValue": "gem",
+          "numberValue": null,
+          "booleanValue": null,
+          "vector3Value": null
+        },
+        {
+          "key": "semanticId",
+          "kind": "string",
+          "stringValue": "gem.5",
+          "numberValue": null,
+          "booleanValue": null,
+          "vector3Value": null
+        }
+      ],
+      "effectiveId": "gem.5"
+    },
+    {
+      "semanticId": "platform.shuttle",
+      "localKey": "local:level:platform.shuttle#19",
+      "name": "platform.shuttle",
+      "parentIndex": null,
+      "sourceNodeIndex": 19,
+      "localPosition": {
+        "x": -4,
+        "y": 7,
+        "z": -51.4
+      },
+      "localRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "localScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "worldPosition": {
+        "x": -4,
+        "y": 7,
+        "z": -51.4
+      },
+      "worldRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "worldScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "worldBoundsMin": {
+        "x": -5.6,
+        "y": 6.55,
+        "z": -53
+      },
+      "worldBoundsMax": {
+        "x": -2.3999996,
+        "y": 7.012,
+        "z": -49.800003
+      },
+      "assetHash": "15f709fa549b2c1c",
+      "meshName": "platform.shuttle",
+      "materialNames": [
+        "Rock",
+        "Wood",
+        "Trim"
+      ],
+      "collider": {
+        "center": {
+          "x": -3.9999998,
+          "y": 6.781,
+          "z": -51.4
+        },
+        "size": {
+          "x": 3.2000005,
+          "y": 0.46199998,
+          "z": 3.2000003
+        },
+        "orientation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "w": 1,
+          "value": {
+            "isIdentity": true
+          }
+        }
+      },
+      "isWalkable": true,
+      "hasCollision": true,
+      "role": "platform",
+      "interaction": null,
+      "targetRegion": null,
+      "targetPortal": null,
+      "extras": [
+        {
+          "key": "collision",
+          "kind": "boolean",
+          "stringValue": null,
+          "numberValue": null,
+          "booleanValue": true,
+          "vector3Value": null
+        },
+        {
+          "key": "navWalkable",
+          "kind": "boolean",
+          "stringValue": null,
+          "numberValue": null,
+          "booleanValue": true,
+          "vector3Value": null
+        },
+        {
+          "key": "period",
+          "kind": "number",
+          "stringValue": null,
+          "numberValue": 8,
+          "booleanValue": null,
+          "vector3Value": null
+        },
+        {
+          "key": "role",
+          "kind": "string",
+          "stringValue": "platform",
+          "numberValue": null,
+          "booleanValue": null,
+          "vector3Value": null
+        },
+        {
+          "key": "semanticId",
+          "kind": "string",
+          "stringValue": "platform.shuttle",
+          "numberValue": null,
+          "booleanValue": null,
+          "vector3Value": null
+        },
+        {
+          "key": "spin",
+          "kind": "number",
+          "stringValue": null,
+          "numberValue": 0,
+          "booleanValue": null,
+          "vector3Value": null
+        },
+        {
+          "key": "travel",
+          "kind": "vector3",
+          "stringValue": null,
+          "numberValue": null,
+          "booleanValue": null,
+          "vector3Value": {
+            "x": 8,
+            "y": 0,
+            "z": 0
+          }
+        }
+      ],
+      "effectiveId": "platform.shuttle"
+    },
+    {
+      "semanticId": "gem.6",
+      "localKey": "local:level:gem.6#20",
+      "name": "gem.6",
+      "parentIndex": null,
+      "sourceNodeIndex": 20,
+      "localPosition": {
+        "x": 0,
+        "y": 8,
+        "z": -51.4
+      },
+      "localRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "localScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "worldPosition": {
+        "x": 0,
+        "y": 8,
+        "z": -51.4
+      },
+      "worldRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "worldScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "worldBoundsMin": {
+        "x": -0.20784612,
+        "y": 7.68,
+        "z": -51.640003
+      },
+      "worldBoundsMax": {
+        "x": 0.20784613,
+        "y": 8.32,
+        "z": -51.16
+      },
+      "assetHash": "f08cae2f5cbd2e1e",
+      "meshName": "Gem",
+      "materialNames": [
+        "Gold"
+      ],
+      "collider": null,
+      "isWalkable": false,
+      "hasCollision": false,
+      "role": "gem",
+      "interaction": null,
+      "targetRegion": null,
+      "targetPortal": null,
+      "extras": [
+        {
+          "key": "role",
+          "kind": "string",
+          "stringValue": "gem",
+          "numberValue": null,
+          "booleanValue": null,
+          "vector3Value": null
+        },
+        {
+          "key": "semanticId",
+          "kind": "string",
+          "stringValue": "gem.6",
+          "numberValue": null,
+          "booleanValue": null,
+          "vector3Value": null
+        }
+      ],
+      "effectiveId": "gem.6"
+    },
+    {
+      "semanticId": "island.goal",
+      "localKey": "local:level:island.goal#21",
+      "name": "island.goal",
+      "parentIndex": null,
+      "sourceNodeIndex": 21,
+      "localPosition": {
+        "x": 0,
+        "y": 7,
+        "z": -59
+      },
+      "localRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "localScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "worldPosition": {
+        "x": 0,
+        "y": 7,
+        "z": -59
+      },
+      "worldRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "worldScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "worldBoundsMin": {
+        "x": -4.4999995,
+        "y": 3.6,
+        "z": -63.5
+      },
+      "worldBoundsMax": {
+        "x": 4.5000014,
+        "y": 7,
+        "z": -54.5
+      },
+      "assetHash": "2c088d05f8875db3",
+      "meshName": "island.goal",
+      "materialNames": [
+        "Grass",
+        "Rock"
+      ],
+      "collider": {
+        "center": {
+          "x": 9.536743E-07,
+          "y": 5.3,
+          "z": -59
+        },
+        "size": {
+          "x": 9.000001,
+          "y": 3.4,
+          "z": 9
+        },
+        "orientation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "w": 1,
+          "value": {
+            "isIdentity": true
+          }
+        }
+      },
+      "isWalkable": true,
+      "hasCollision": true,
+      "role": null,
+      "interaction": null,
+      "targetRegion": null,
+      "targetPortal": null,
+      "extras": [
+        {
+          "key": "collision",
+          "kind": "boolean",
+          "stringValue": null,
+          "numberValue": null,
+          "booleanValue": true,
+          "vector3Value": null
+        },
+        {
+          "key": "navWalkable",
+          "kind": "boolean",
+          "stringValue": null,
+          "numberValue": null,
+          "booleanValue": true,
+          "vector3Value": null
+        },
+        {
+          "key": "semanticId",
+          "kind": "string",
+          "stringValue": "island.goal",
+          "numberValue": null,
+          "booleanValue": null,
+          "vector3Value": null
+        }
+      ],
+      "effectiveId": "island.goal"
+    },
+    {
+      "semanticId": "goal",
+      "localKey": "local:level:goal#22",
+      "name": "goal",
+      "parentIndex": null,
+      "sourceNodeIndex": 22,
+      "localPosition": {
+        "x": 0,
+        "y": 7,
+        "z": -60
+      },
+      "localRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "localScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "worldPosition": {
+        "x": 0,
+        "y": 7,
+        "z": -60
+      },
+      "worldRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "worldScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "worldBoundsMin": {
+        "x": -0.9238796,
+        "y": 7,
+        "z": -60.92388
+      },
+      "worldBoundsMax": {
+        "x": 1.6000001,
+        "y": 10.6,
+        "z": -59.076122
+      },
+      "assetHash": "1191aa88d5d14a69",
+      "meshName": "Goal",
+      "materialNames": [
+        "Rock",
+        "Wood",
+        "Flag"
+      ],
+      "collider": null,
+      "isWalkable": false,
+      "hasCollision": false,
+      "role": "goal",
+      "interaction": null,
+      "targetRegion": null,
+      "targetPortal": null,
+      "extras": [
+        {
+          "key": "radius",
+          "kind": "number",
+          "stringValue": null,
+          "numberValue": 1.8,
+          "booleanValue": null,
+          "vector3Value": null
+        },
+        {
+          "key": "role",
+          "kind": "string",
+          "stringValue": "goal",
+          "numberValue": null,
+          "booleanValue": null,
+          "vector3Value": null
+        },
+        {
+          "key": "semanticId",
+          "kind": "string",
+          "stringValue": "goal",
+          "numberValue": null,
+          "booleanValue": null,
+          "vector3Value": null
+        }
+      ],
+      "effectiveId": "goal"
+    },
+    {
+      "semanticId": "tree.23",
+      "localKey": "local:level:tree.23#23",
+      "name": "tree.23",
+      "parentIndex": null,
+      "sourceNodeIndex": 23,
+      "localPosition": {
+        "x": -3,
+        "y": 0,
+        "z": -2.6
+      },
+      "localRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "localScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "worldPosition": {
+        "x": -3,
+        "y": 0,
+        "z": -2.6
+      },
+      "worldRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "worldScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "worldBoundsMin": {
+        "x": -3.2,
+        "y": 0,
+        "z": -2.7902112
+      },
+      "worldBoundsMax": {
+        "x": -2.8381965,
+        "y": 1.4,
+        "z": -2.4097886
+      },
+      "assetHash": "5e3d13f062a675c7",
+      "meshName": "Trunk",
+      "materialNames": [
+        "Wood"
+      ],
+      "collider": {
+        "center": {
+          "x": -3.0190983,
+          "y": 0.7,
+          "z": -2.6
+        },
+        "size": {
+          "x": 0.3618034,
+          "y": 1.4,
+          "z": 0.38042262
+        },
+        "orientation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "w": 1,
+          "value": {
+            "isIdentity": true
+          }
+        }
+      },
+      "isWalkable": false,
+      "hasCollision": true,
+      "role": null,
+      "interaction": null,
+      "targetRegion": null,
+      "targetPortal": null,
+      "extras": [
+        {
+          "key": "collision",
+          "kind": "boolean",
+          "stringValue": null,
+          "numberValue": null,
+          "booleanValue": true,
+          "vector3Value": null
+        },
+        {
+          "key": "semanticId",
+          "kind": "string",
+          "stringValue": "tree.23",
+          "numberValue": null,
+          "booleanValue": null,
+          "vector3Value": null
+        }
+      ],
+      "effectiveId": "tree.23"
+    },
+    {
+      "semanticId": "tree.23.crown",
+      "localKey": "local:level:tree.23.crown#24",
+      "name": "tree.23.crown",
+      "parentIndex": null,
+      "sourceNodeIndex": 24,
+      "localPosition": {
+        "x": -3,
+        "y": 0,
+        "z": -2.6
+      },
+      "localRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "localScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "worldPosition": {
+        "x": -3,
+        "y": 0,
+        "z": -2.6
+      },
+      "worldRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "worldScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "worldBoundsMin": {
+        "x": -3.9093268,
+        "y": 1.1,
+        "z": -3.6499999
+      },
+      "worldBoundsMax": {
+        "x": -2.0906732,
+        "y": 3.2,
+        "z": -1.55
+      },
+      "assetHash": "b4f7d7759d2c03c4",
+      "meshName": "Crown",
+      "materialNames": [
+        "Leaf"
+      ],
+      "collider": null,
+      "isWalkable": false,
+      "hasCollision": false,
+      "role": null,
+      "interaction": null,
+      "targetRegion": null,
+      "targetPortal": null,
+      "extras": [
+        {
+          "key": "semanticId",
+          "kind": "string",
+          "stringValue": "tree.23.crown",
+          "numberValue": null,
+          "booleanValue": null,
+          "vector3Value": null
+        }
+      ],
+      "effectiveId": "tree.23.crown"
+    },
+    {
+      "semanticId": "tree.25",
+      "localKey": "local:level:tree.25#25",
+      "name": "tree.25",
+      "parentIndex": null,
+      "sourceNodeIndex": 25,
+      "localPosition": {
+        "x": 3.1,
+        "y": 0,
+        "z": 0.5
+      },
+      "localRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "localScale": {
+        "x": 0.8,
+        "y": 0.8,
+        "z": 0.8
+      },
+      "worldPosition": {
+        "x": 3.1,
+        "y": 0,
+        "z": 0.5
+      },
+      "worldRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "worldScale": {
+        "x": 0.8,
+        "y": 0.8,
+        "z": 0.8
+      },
+      "worldBoundsMin": {
+        "x": 2.9399998,
+        "y": 0,
+        "z": 0.34783095
+      },
+      "worldBoundsMax": {
+        "x": 3.2294426,
+        "y": 1.12,
+        "z": 0.65216905
+      },
+      "assetHash": "5e3d13f062a675c7",
+      "meshName": "Trunk",
+      "materialNames": [
+        "Wood"
+      ],
+      "collider": {
+        "center": {
+          "x": 3.0847213,
+          "y": 0.56,
+          "z": 0.5
+        },
+        "size": {
+          "x": 0.28944275,
+          "y": 1.12,
+          "z": 0.3043381
+        },
+        "orientation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "w": 1,
+          "value": {
+            "isIdentity": true
+          }
+        }
+      },
+      "isWalkable": false,
+      "hasCollision": true,
+      "role": null,
+      "interaction": null,
+      "targetRegion": null,
+      "targetPortal": null,
+      "extras": [
+        {
+          "key": "collision",
+          "kind": "boolean",
+          "stringValue": null,
+          "numberValue": null,
+          "booleanValue": true,
+          "vector3Value": null
+        },
+        {
+          "key": "semanticId",
+          "kind": "string",
+          "stringValue": "tree.25",
+          "numberValue": null,
+          "booleanValue": null,
+          "vector3Value": null
+        }
+      ],
+      "effectiveId": "tree.25"
+    },
+    {
+      "semanticId": "tree.25.crown",
+      "localKey": "local:level:tree.25.crown#26",
+      "name": "tree.25.crown",
+      "parentIndex": null,
+      "sourceNodeIndex": 26,
+      "localPosition": {
+        "x": 3.1,
+        "y": 0,
+        "z": 0.5
+      },
+      "localRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "localScale": {
+        "x": 0.8,
+        "y": 0.8,
+        "z": 0.8
+      },
+      "worldPosition": {
+        "x": 3.1,
+        "y": 0,
+        "z": 0.5
+      },
+      "worldRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "worldScale": {
+        "x": 0.8,
+        "y": 0.8,
+        "z": 0.8
+      },
+      "worldBoundsMin": {
+        "x": 2.3725386,
+        "y": 0.88000005,
+        "z": -0.33999997
+      },
+      "worldBoundsMax": {
+        "x": 3.8274612,
+        "y": 2.5600002,
+        "z": 1.3399999
+      },
+      "assetHash": "b4f7d7759d2c03c4",
+      "meshName": "Crown",
+      "materialNames": [
+        "Leaf"
+      ],
+      "collider": null,
+      "isWalkable": false,
+      "hasCollision": false,
+      "role": null,
+      "interaction": null,
+      "targetRegion": null,
+      "targetPortal": null,
+      "extras": [
+        {
+          "key": "semanticId",
+          "kind": "string",
+          "stringValue": "tree.25.crown",
+          "numberValue": null,
+          "booleanValue": null,
+          "vector3Value": null
+        }
+      ],
+      "effectiveId": "tree.25.crown"
+    },
+    {
+      "semanticId": "tree.27",
+      "localKey": "local:level:tree.27#27",
+      "name": "tree.27",
+      "parentIndex": null,
+      "sourceNodeIndex": 27,
+      "localPosition": {
+        "x": -3,
+        "y": 0,
+        "z": 2.8
+      },
+      "localRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "localScale": {
+        "x": 0.7,
+        "y": 0.7,
+        "z": 0.7
+      },
+      "worldPosition": {
+        "x": -3,
+        "y": 0,
+        "z": 2.8
+      },
+      "worldRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "worldScale": {
+        "x": 0.7,
+        "y": 0.7,
+        "z": 0.7
+      },
+      "worldBoundsMin": {
+        "x": -3.14,
+        "y": 0,
+        "z": 2.666852
+      },
+      "worldBoundsMax": {
+        "x": -2.8867376,
+        "y": 0.97999996,
+        "z": 2.933148
+      },
+      "assetHash": "5e3d13f062a675c7",
+      "meshName": "Trunk",
+      "materialNames": [
+        "Wood"
+      ],
+      "collider": {
+        "center": {
+          "x": -3.0133688,
+          "y": 0.48999998,
+          "z": 2.8
+        },
+        "size": {
+          "x": 0.25326237,
+          "y": 0.97999996,
+          "z": 0.26629582
+        },
+        "orientation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "w": 1,
+          "value": {
+            "isIdentity": true
+          }
+        }
+      },
+      "isWalkable": false,
+      "hasCollision": true,
+      "role": null,
+      "interaction": null,
+      "targetRegion": null,
+      "targetPortal": null,
+      "extras": [
+        {
+          "key": "collision",
+          "kind": "boolean",
+          "stringValue": null,
+          "numberValue": null,
+          "booleanValue": true,
+          "vector3Value": null
+        },
+        {
+          "key": "semanticId",
+          "kind": "string",
+          "stringValue": "tree.27",
+          "numberValue": null,
+          "booleanValue": null,
+          "vector3Value": null
+        }
+      ],
+      "effectiveId": "tree.27"
+    },
+    {
+      "semanticId": "tree.27.crown",
+      "localKey": "local:level:tree.27.crown#28",
+      "name": "tree.27.crown",
+      "parentIndex": null,
+      "sourceNodeIndex": 28,
+      "localPosition": {
+        "x": -3,
+        "y": 0,
+        "z": 2.8
+      },
+      "localRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "localScale": {
+        "x": 0.7,
+        "y": 0.7,
+        "z": 0.7
+      },
+      "worldPosition": {
+        "x": -3,
+        "y": 0,
+        "z": 2.8
+      },
+      "worldRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "worldScale": {
+        "x": 0.7,
+        "y": 0.7,
+        "z": 0.7
+      },
+      "worldBoundsMin": {
+        "x": -3.6365287,
+        "y": 0.77,
+        "z": 2.065
+      },
+      "worldBoundsMax": {
+        "x": -2.3634713,
+        "y": 2.24,
+        "z": 3.5349998
+      },
+      "assetHash": "b4f7d7759d2c03c4",
+      "meshName": "Crown",
+      "materialNames": [
+        "Leaf"
+      ],
+      "collider": null,
+      "isWalkable": false,
+      "hasCollision": false,
+      "role": null,
+      "interaction": null,
+      "targetRegion": null,
+      "targetPortal": null,
+      "extras": [
+        {
+          "key": "semanticId",
+          "kind": "string",
+          "stringValue": "tree.27.crown",
+          "numberValue": null,
+          "booleanValue": null,
+          "vector3Value": null
+        }
+      ],
+      "effectiveId": "tree.27.crown"
+    },
+    {
+      "semanticId": "tree.29",
+      "localKey": "local:level:tree.29#29",
+      "name": "tree.29",
+      "parentIndex": null,
+      "sourceNodeIndex": 29,
+      "localPosition": {
+        "x": 2.6,
+        "y": 0,
+        "z": -21.8
+      },
+      "localRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "localScale": {
+        "x": 0.9,
+        "y": 0.9,
+        "z": 0.9
+      },
+      "worldPosition": {
+        "x": 2.6,
+        "y": 0,
+        "z": -21.8
+      },
+      "worldRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "worldScale": {
+        "x": 0.9,
+        "y": 0.9,
+        "z": 0.9
+      },
+      "worldBoundsMin": {
+        "x": 2.4199998,
+        "y": 0,
+        "z": -21.97119
+      },
+      "worldBoundsMax": {
+        "x": 2.7456229,
+        "y": 1.26,
+        "z": -21.628809
+      },
+      "assetHash": "5e3d13f062a675c7",
+      "meshName": "Trunk",
+      "materialNames": [
+        "Wood"
+      ],
+      "collider": {
+        "center": {
+          "x": 2.5828114,
+          "y": 0.63,
+          "z": -21.8
+        },
+        "size": {
+          "x": 0.32562307,
+          "y": 1.26,
+          "z": 0.34238034
+        },
+        "orientation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "w": 1,
+          "value": {
+            "isIdentity": true
+          }
+        }
+      },
+      "isWalkable": false,
+      "hasCollision": true,
+      "role": null,
+      "interaction": null,
+      "targetRegion": null,
+      "targetPortal": null,
+      "extras": [
+        {
+          "key": "collision",
+          "kind": "boolean",
+          "stringValue": null,
+          "numberValue": null,
+          "booleanValue": true,
+          "vector3Value": null
+        },
+        {
+          "key": "semanticId",
+          "kind": "string",
+          "stringValue": "tree.29",
+          "numberValue": null,
+          "booleanValue": null,
+          "vector3Value": null
+        }
+      ],
+      "effectiveId": "tree.29"
+    },
+    {
+      "semanticId": "tree.29.crown",
+      "localKey": "local:level:tree.29.crown#30",
+      "name": "tree.29.crown",
+      "parentIndex": null,
+      "sourceNodeIndex": 30,
+      "localPosition": {
+        "x": 2.6,
+        "y": 0,
+        "z": -21.8
+      },
+      "localRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "localScale": {
+        "x": 0.9,
+        "y": 0.9,
+        "z": 0.9
+      },
+      "worldPosition": {
+        "x": 2.6,
+        "y": 0,
+        "z": -21.8
+      },
+      "worldRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "worldScale": {
+        "x": 0.9,
+        "y": 0.9,
+        "z": 0.9
+      },
+      "worldBoundsMin": {
+        "x": 1.7816058,
+        "y": 0.99,
+        "z": -22.744999
+      },
+      "worldBoundsMax": {
+        "x": 3.418394,
+        "y": 2.8799999,
+        "z": -20.855
+      },
+      "assetHash": "b4f7d7759d2c03c4",
+      "meshName": "Crown",
+      "materialNames": [
+        "Leaf"
+      ],
+      "collider": null,
+      "isWalkable": false,
+      "hasCollision": false,
+      "role": null,
+      "interaction": null,
+      "targetRegion": null,
+      "targetPortal": null,
+      "extras": [
+        {
+          "key": "semanticId",
+          "kind": "string",
+          "stringValue": "tree.29.crown",
+          "numberValue": null,
+          "booleanValue": null,
+          "vector3Value": null
+        }
+      ],
+      "effectiveId": "tree.29.crown"
+    },
+    {
+      "semanticId": "tree.31",
+      "localKey": "local:level:tree.31#31",
+      "name": "tree.31",
+      "parentIndex": null,
+      "sourceNodeIndex": 31,
+      "localPosition": {
+        "x": 2.6,
+        "y": 7,
+        "z": -40
+      },
+      "localRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "localScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "worldPosition": {
+        "x": 2.6,
+        "y": 7,
+        "z": -40
+      },
+      "worldRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "worldScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "worldBoundsMin": {
+        "x": 2.3999999,
+        "y": 7,
+        "z": -40.190212
+      },
+      "worldBoundsMax": {
+        "x": 2.7618034,
+        "y": 8.4,
+        "z": -39.809788
+      },
+      "assetHash": "5e3d13f062a675c7",
+      "meshName": "Trunk",
+      "materialNames": [
+        "Wood"
+      ],
+      "collider": {
+        "center": {
+          "x": 2.5809016,
+          "y": 7.7,
+          "z": -40
+        },
+        "size": {
+          "x": 0.3618034,
+          "y": 1.4,
+          "z": 0.38042262
+        },
+        "orientation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "w": 1,
+          "value": {
+            "isIdentity": true
+          }
+        }
+      },
+      "isWalkable": false,
+      "hasCollision": true,
+      "role": null,
+      "interaction": null,
+      "targetRegion": null,
+      "targetPortal": null,
+      "extras": [
+        {
+          "key": "collision",
+          "kind": "boolean",
+          "stringValue": null,
+          "numberValue": null,
+          "booleanValue": true,
+          "vector3Value": null
+        },
+        {
+          "key": "semanticId",
+          "kind": "string",
+          "stringValue": "tree.31",
+          "numberValue": null,
+          "booleanValue": null,
+          "vector3Value": null
+        }
+      ],
+      "effectiveId": "tree.31"
+    },
+    {
+      "semanticId": "tree.31.crown",
+      "localKey": "local:level:tree.31.crown#32",
+      "name": "tree.31.crown",
+      "parentIndex": null,
+      "sourceNodeIndex": 32,
+      "localPosition": {
+        "x": 2.6,
+        "y": 7,
+        "z": -40
+      },
+      "localRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "localScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "worldPosition": {
+        "x": 2.6,
+        "y": 7,
+        "z": -40
+      },
+      "worldRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "worldScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "worldBoundsMin": {
+        "x": 1.6906731,
+        "y": 8.1,
+        "z": -41.05
+      },
+      "worldBoundsMax": {
+        "x": 3.5093267,
+        "y": 10.2,
+        "z": -38.95
+      },
+      "assetHash": "b4f7d7759d2c03c4",
+      "meshName": "Crown",
+      "materialNames": [
+        "Leaf"
+      ],
+      "collider": null,
+      "isWalkable": false,
+      "hasCollision": false,
+      "role": null,
+      "interaction": null,
+      "targetRegion": null,
+      "targetPortal": null,
+      "extras": [
+        {
+          "key": "semanticId",
+          "kind": "string",
+          "stringValue": "tree.31.crown",
+          "numberValue": null,
+          "booleanValue": null,
+          "vector3Value": null
+        }
+      ],
+      "effectiveId": "tree.31.crown"
+    },
+    {
+      "semanticId": "tree.33",
+      "localKey": "local:level:tree.33#33",
+      "name": "tree.33",
+      "parentIndex": null,
+      "sourceNodeIndex": 33,
+      "localPosition": {
+        "x": -2.5,
+        "y": 7,
+        "z": -40.4
+      },
+      "localRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "localScale": {
+        "x": 0.75,
+        "y": 0.75,
+        "z": 0.75
+      },
+      "worldPosition": {
+        "x": -2.5,
+        "y": 7,
+        "z": -40.4
+      },
+      "worldRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "worldScale": {
+        "x": 0.75,
+        "y": 0.75,
+        "z": 0.75
+      },
+      "worldBoundsMin": {
+        "x": -2.65,
+        "y": 7,
+        "z": -40.54266
+      },
+      "worldBoundsMax": {
+        "x": -2.3786473,
+        "y": 8.05,
+        "z": -40.257343
+      },
+      "assetHash": "5e3d13f062a675c7",
+      "meshName": "Trunk",
+      "materialNames": [
+        "Wood"
+      ],
+      "collider": {
+        "center": {
+          "x": -2.5143237,
+          "y": 7.525,
+          "z": -40.4
+        },
+        "size": {
+          "x": 0.27135256,
+          "y": 1.05,
+          "z": 0.28531697
+        },
+        "orientation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "w": 1,
+          "value": {
+            "isIdentity": true
+          }
+        }
+      },
+      "isWalkable": false,
+      "hasCollision": true,
+      "role": null,
+      "interaction": null,
+      "targetRegion": null,
+      "targetPortal": null,
+      "extras": [
+        {
+          "key": "collision",
+          "kind": "boolean",
+          "stringValue": null,
+          "numberValue": null,
+          "booleanValue": true,
+          "vector3Value": null
+        },
+        {
+          "key": "semanticId",
+          "kind": "string",
+          "stringValue": "tree.33",
+          "numberValue": null,
+          "booleanValue": null,
+          "vector3Value": null
+        }
+      ],
+      "effectiveId": "tree.33"
+    },
+    {
+      "semanticId": "tree.33.crown",
+      "localKey": "local:level:tree.33.crown#34",
+      "name": "tree.33.crown",
+      "parentIndex": null,
+      "sourceNodeIndex": 34,
+      "localPosition": {
+        "x": -2.5,
+        "y": 7,
+        "z": -40.4
+      },
+      "localRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "localScale": {
+        "x": 0.75,
+        "y": 0.75,
+        "z": 0.75
+      },
+      "worldPosition": {
+        "x": -2.5,
+        "y": 7,
+        "z": -40.4
+      },
+      "worldRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "worldScale": {
+        "x": 0.75,
+        "y": 0.75,
+        "z": 0.75
+      },
+      "worldBoundsMin": {
+        "x": -3.181995,
+        "y": 7.825,
+        "z": -41.1875
+      },
+      "worldBoundsMax": {
+        "x": -1.8180048,
+        "y": 9.4,
+        "z": -39.612503
+      },
+      "assetHash": "b4f7d7759d2c03c4",
+      "meshName": "Crown",
+      "materialNames": [
+        "Leaf"
+      ],
+      "collider": null,
+      "isWalkable": false,
+      "hasCollision": false,
+      "role": null,
+      "interaction": null,
+      "targetRegion": null,
+      "targetPortal": null,
+      "extras": [
+        {
+          "key": "semanticId",
+          "kind": "string",
+          "stringValue": "tree.33.crown",
+          "numberValue": null,
+          "booleanValue": null,
+          "vector3Value": null
+        }
+      ],
+      "effectiveId": "tree.33.crown"
+    },
+    {
+      "semanticId": "tree.35",
+      "localKey": "local:level:tree.35#35",
+      "name": "tree.35",
+      "parentIndex": null,
+      "sourceNodeIndex": 35,
+      "localPosition": {
+        "x": 3.4,
+        "y": 7,
+        "z": -62.3
+      },
+      "localRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "localScale": {
+        "x": 1.1,
+        "y": 1.1,
+        "z": 1.1
+      },
+      "worldPosition": {
+        "x": 3.4,
+        "y": 7,
+        "z": -62.3
+      },
+      "worldRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "worldScale": {
+        "x": 1.1,
+        "y": 1.1,
+        "z": 1.1
+      },
+      "worldBoundsMin": {
+        "x": 3.18,
+        "y": 7,
+        "z": -62.50923
+      },
+      "worldBoundsMax": {
+        "x": 3.5779839,
+        "y": 8.54,
+        "z": -62.090767
+      },
+      "assetHash": "5e3d13f062a675c7",
+      "meshName": "Trunk",
+      "materialNames": [
+        "Wood"
+      ],
+      "collider": {
+        "center": {
+          "x": 3.378992,
+          "y": 7.77,
+          "z": -62.3
+        },
+        "size": {
+          "x": 0.39798376,
+          "y": 1.54,
+          "z": 0.4184649
+        },
+        "orientation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "w": 1,
+          "value": {
+            "isIdentity": true
+          }
+        }
+      },
+      "isWalkable": false,
+      "hasCollision": true,
+      "role": null,
+      "interaction": null,
+      "targetRegion": null,
+      "targetPortal": null,
+      "extras": [
+        {
+          "key": "collision",
+          "kind": "boolean",
+          "stringValue": null,
+          "numberValue": null,
+          "booleanValue": true,
+          "vector3Value": null
+        },
+        {
+          "key": "semanticId",
+          "kind": "string",
+          "stringValue": "tree.35",
+          "numberValue": null,
+          "booleanValue": null,
+          "vector3Value": null
+        }
+      ],
+      "effectiveId": "tree.35"
+    },
+    {
+      "semanticId": "tree.35.crown",
+      "localKey": "local:level:tree.35.crown#36",
+      "name": "tree.35.crown",
+      "parentIndex": null,
+      "sourceNodeIndex": 36,
+      "localPosition": {
+        "x": 3.4,
+        "y": 7,
+        "z": -62.3
+      },
+      "localRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "localScale": {
+        "x": 1.1,
+        "y": 1.1,
+        "z": 1.1
+      },
+      "worldPosition": {
+        "x": 3.4,
+        "y": 7,
+        "z": -62.3
+      },
+      "worldRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "worldScale": {
+        "x": 1.1,
+        "y": 1.1,
+        "z": 1.1
+      },
+      "worldBoundsMin": {
+        "x": 2.3997407,
+        "y": 8.21,
+        "z": -63.454998
+      },
+      "worldBoundsMax": {
+        "x": 4.4002595,
+        "y": 10.52,
+        "z": -61.145
+      },
+      "assetHash": "b4f7d7759d2c03c4",
+      "meshName": "Crown",
+      "materialNames": [
+        "Leaf"
+      ],
+      "collider": null,
+      "isWalkable": false,
+      "hasCollision": false,
+      "role": null,
+      "interaction": null,
+      "targetRegion": null,
+      "targetPortal": null,
+      "extras": [
+        {
+          "key": "semanticId",
+          "kind": "string",
+          "stringValue": "tree.35.crown",
+          "numberValue": null,
+          "booleanValue": null,
+          "vector3Value": null
+        }
+      ],
+      "effectiveId": "tree.35.crown"
+    },
+    {
+      "semanticId": "tree.37",
+      "localKey": "local:level:tree.37#37",
+      "name": "tree.37",
+      "parentIndex": null,
+      "sourceNodeIndex": 37,
+      "localPosition": {
+        "x": -3.3,
+        "y": 7,
+        "z": -61.8
+      },
+      "localRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "localScale": {
+        "x": 0.9,
+        "y": 0.9,
+        "z": 0.9
+      },
+      "worldPosition": {
+        "x": -3.3,
+        "y": 7,
+        "z": -61.8
+      },
+      "worldRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "worldScale": {
+        "x": 0.9,
+        "y": 0.9,
+        "z": 0.9
+      },
+      "worldBoundsMin": {
+        "x": -3.48,
+        "y": 7,
+        "z": -61.971188
+      },
+      "worldBoundsMax": {
+        "x": -3.154377,
+        "y": 8.26,
+        "z": -61.62881
+      },
+      "assetHash": "5e3d13f062a675c7",
+      "meshName": "Trunk",
+      "materialNames": [
+        "Wood"
+      ],
+      "collider": {
+        "center": {
+          "x": -3.3171885,
+          "y": 7.63,
+          "z": -61.8
+        },
+        "size": {
+          "x": 0.32562307,
+          "y": 1.26,
+          "z": 0.34238034
+        },
+        "orientation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "w": 1,
+          "value": {
+            "isIdentity": true
+          }
+        }
+      },
+      "isWalkable": false,
+      "hasCollision": true,
+      "role": null,
+      "interaction": null,
+      "targetRegion": null,
+      "targetPortal": null,
+      "extras": [
+        {
+          "key": "collision",
+          "kind": "boolean",
+          "stringValue": null,
+          "numberValue": null,
+          "booleanValue": true,
+          "vector3Value": null
+        },
+        {
+          "key": "semanticId",
+          "kind": "string",
+          "stringValue": "tree.37",
+          "numberValue": null,
+          "booleanValue": null,
+          "vector3Value": null
+        }
+      ],
+      "effectiveId": "tree.37"
+    },
+    {
+      "semanticId": "tree.37.crown",
+      "localKey": "local:level:tree.37.crown#38",
+      "name": "tree.37.crown",
+      "parentIndex": null,
+      "sourceNodeIndex": 38,
+      "localPosition": {
+        "x": -3.3,
+        "y": 7,
+        "z": -61.8
+      },
+      "localRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "localScale": {
+        "x": 0.9,
+        "y": 0.9,
+        "z": 0.9
+      },
+      "worldPosition": {
+        "x": -3.3,
+        "y": 7,
+        "z": -61.8
+      },
+      "worldRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "worldScale": {
+        "x": 0.9,
+        "y": 0.9,
+        "z": 0.9
+      },
+      "worldBoundsMin": {
+        "x": -4.118394,
+        "y": 7.99,
+        "z": -62.745
+      },
+      "worldBoundsMax": {
+        "x": -2.481606,
+        "y": 9.88,
+        "z": -60.855
+      },
+      "assetHash": "b4f7d7759d2c03c4",
+      "meshName": "Crown",
+      "materialNames": [
+        "Leaf"
+      ],
+      "collider": null,
+      "isWalkable": false,
+      "hasCollision": false,
+      "role": null,
+      "interaction": null,
+      "targetRegion": null,
+      "targetPortal": null,
+      "extras": [
+        {
+          "key": "semanticId",
+          "kind": "string",
+          "stringValue": "tree.37.crown",
+          "numberValue": null,
+          "booleanValue": null,
+          "vector3Value": null
+        }
+      ],
+      "effectiveId": "tree.37.crown"
+    },
+    {
+      "semanticId": "tree.39",
+      "localKey": "local:level:tree.39#39",
+      "name": "tree.39",
+      "parentIndex": null,
+      "sourceNodeIndex": 39,
+      "localPosition": {
+        "x": -3.6,
+        "y": 7,
+        "z": -56
+      },
+      "localRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "localScale": {
+        "x": 0.7,
+        "y": 0.7,
+        "z": 0.7
+      },
+      "worldPosition": {
+        "x": -3.6,
+        "y": 7,
+        "z": -56
+      },
+      "worldRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "worldScale": {
+        "x": 0.7,
+        "y": 0.7,
+        "z": 0.7
+      },
+      "worldBoundsMin": {
+        "x": -3.74,
+        "y": 7,
+        "z": -56.13315
+      },
+      "worldBoundsMax": {
+        "x": -3.4867375,
+        "y": 7.98,
+        "z": -55.86685
+      },
+      "assetHash": "5e3d13f062a675c7",
+      "meshName": "Trunk",
+      "materialNames": [
+        "Wood"
+      ],
+      "collider": {
+        "center": {
+          "x": -3.6133687,
+          "y": 7.49,
+          "z": -56
+        },
+        "size": {
+          "x": 0.25326237,
+          "y": 0.97999996,
+          "z": 0.26629582
+        },
+        "orientation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "w": 1,
+          "value": {
+            "isIdentity": true
+          }
+        }
+      },
+      "isWalkable": false,
+      "hasCollision": true,
+      "role": null,
+      "interaction": null,
+      "targetRegion": null,
+      "targetPortal": null,
+      "extras": [
+        {
+          "key": "collision",
+          "kind": "boolean",
+          "stringValue": null,
+          "numberValue": null,
+          "booleanValue": true,
+          "vector3Value": null
+        },
+        {
+          "key": "semanticId",
+          "kind": "string",
+          "stringValue": "tree.39",
+          "numberValue": null,
+          "booleanValue": null,
+          "vector3Value": null
+        }
+      ],
+      "effectiveId": "tree.39"
+    },
+    {
+      "semanticId": "tree.39.crown",
+      "localKey": "local:level:tree.39.crown#40",
+      "name": "tree.39.crown",
+      "parentIndex": null,
+      "sourceNodeIndex": 40,
+      "localPosition": {
+        "x": -3.6,
+        "y": 7,
+        "z": -56
+      },
+      "localRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "localScale": {
+        "x": 0.7,
+        "y": 0.7,
+        "z": 0.7
+      },
+      "worldPosition": {
+        "x": -3.6,
+        "y": 7,
+        "z": -56
+      },
+      "worldRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "worldScale": {
+        "x": 0.7,
+        "y": 0.7,
+        "z": 0.7
+      },
+      "worldBoundsMin": {
+        "x": -4.2365284,
+        "y": 7.77,
+        "z": -56.735
+      },
+      "worldBoundsMax": {
+        "x": -2.9634712,
+        "y": 9.24,
+        "z": -55.265
+      },
+      "assetHash": "b4f7d7759d2c03c4",
+      "meshName": "Crown",
+      "materialNames": [
+        "Leaf"
+      ],
+      "collider": null,
+      "isWalkable": false,
+      "hasCollision": false,
+      "role": null,
+      "interaction": null,
+      "targetRegion": null,
+      "targetPortal": null,
+      "extras": [
+        {
+          "key": "semanticId",
+          "kind": "string",
+          "stringValue": "tree.39.crown",
+          "numberValue": null,
+          "booleanValue": null,
+          "vector3Value": null
+        }
+      ],
+      "effectiveId": "tree.39.crown"
+    },
+    {
+      "semanticId": "scenery.1",
+      "localKey": "local:level:scenery.1#41",
+      "name": "scenery.1",
+      "parentIndex": null,
+      "sourceNodeIndex": 41,
+      "localPosition": {
+        "x": -17,
+        "y": -3,
+        "z": -14
+      },
+      "localRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "localScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "worldPosition": {
+        "x": -17,
+        "y": -3,
+        "z": -14
+      },
+      "worldRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "worldScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "worldBoundsMin": {
+        "x": -20,
+        "y": -6.4,
+        "z": -17.5
+      },
+      "worldBoundsMax": {
+        "x": -13.999999,
+        "y": -3,
+        "z": -10.5
+      },
+      "assetHash": "3f9215314cd7f899",
+      "meshName": "scenery.1",
+      "materialNames": [
+        "Grass",
+        "Rock"
+      ],
+      "collider": {
+        "center": {
+          "x": -17,
+          "y": -4.7,
+          "z": -14
+        },
+        "size": {
+          "x": 6.0000005,
+          "y": 3.4,
+          "z": 7
+        },
+        "orientation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "w": 1,
+          "value": {
+            "isIdentity": true
+          }
+        }
+      },
+      "isWalkable": true,
+      "hasCollision": true,
+      "role": null,
+      "interaction": null,
+      "targetRegion": null,
+      "targetPortal": null,
+      "extras": [
+        {
+          "key": "collision",
+          "kind": "boolean",
+          "stringValue": null,
+          "numberValue": null,
+          "booleanValue": true,
+          "vector3Value": null
+        },
+        {
+          "key": "navWalkable",
+          "kind": "boolean",
+          "stringValue": null,
+          "numberValue": null,
+          "booleanValue": true,
+          "vector3Value": null
+        },
+        {
+          "key": "semanticId",
+          "kind": "string",
+          "stringValue": "scenery.1",
+          "numberValue": null,
+          "booleanValue": null,
+          "vector3Value": null
+        }
+      ],
+      "effectiveId": "scenery.1"
+    },
+    {
+      "semanticId": "tree.42",
+      "localKey": "local:level:tree.42#42",
+      "name": "tree.42",
+      "parentIndex": null,
+      "sourceNodeIndex": 42,
+      "localPosition": {
+        "x": -17,
+        "y": -3,
+        "z": -14
+      },
+      "localRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "localScale": {
+        "x": 1.3,
+        "y": 1.3,
+        "z": 1.3
+      },
+      "worldPosition": {
+        "x": -17,
+        "y": -3,
+        "z": -14
+      },
+      "worldRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "worldScale": {
+        "x": 1.3,
+        "y": 1.3,
+        "z": 1.3
+      },
+      "worldBoundsMin": {
+        "x": -17.26,
+        "y": -3,
+        "z": -14.247274
+      },
+      "worldBoundsMax": {
+        "x": -16.789656,
+        "y": -1.1800001,
+        "z": -13.752726
+      },
+      "assetHash": "5e3d13f062a675c7",
+      "meshName": "Trunk",
+      "materialNames": [
+        "Wood"
+      ],
+      "collider": {
+        "center": {
+          "x": -17.024828,
+          "y": -2.0900002,
+          "z": -14
+        },
+        "size": {
+          "x": 0.47034442,
+          "y": 1.8199999,
+          "z": 0.4945494
+        },
+        "orientation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "w": 1,
+          "value": {
+            "isIdentity": true
+          }
+        }
+      },
+      "isWalkable": false,
+      "hasCollision": true,
+      "role": null,
+      "interaction": null,
+      "targetRegion": null,
+      "targetPortal": null,
+      "extras": [
+        {
+          "key": "collision",
+          "kind": "boolean",
+          "stringValue": null,
+          "numberValue": null,
+          "booleanValue": true,
+          "vector3Value": null
+        },
+        {
+          "key": "semanticId",
+          "kind": "string",
+          "stringValue": "tree.42",
+          "numberValue": null,
+          "booleanValue": null,
+          "vector3Value": null
+        }
+      ],
+      "effectiveId": "tree.42"
+    },
+    {
+      "semanticId": "tree.42.crown",
+      "localKey": "local:level:tree.42.crown#43",
+      "name": "tree.42.crown",
+      "parentIndex": null,
+      "sourceNodeIndex": 43,
+      "localPosition": {
+        "x": -17,
+        "y": -3,
+        "z": -14
+      },
+      "localRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "localScale": {
+        "x": 1.3,
+        "y": 1.3,
+        "z": 1.3
+      },
+      "worldPosition": {
+        "x": -17,
+        "y": -3,
+        "z": -14
+      },
+      "worldRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "worldScale": {
+        "x": 1.3,
+        "y": 1.3,
+        "z": 1.3
+      },
+      "worldBoundsMin": {
+        "x": -18.182125,
+        "y": -1.57,
+        "z": -15.365
+      },
+      "worldBoundsMax": {
+        "x": -15.817875,
+        "y": 1.1599998,
+        "z": -12.635
+      },
+      "assetHash": "b4f7d7759d2c03c4",
+      "meshName": "Crown",
+      "materialNames": [
+        "Leaf"
+      ],
+      "collider": null,
+      "isWalkable": false,
+      "hasCollision": false,
+      "role": null,
+      "interaction": null,
+      "targetRegion": null,
+      "targetPortal": null,
+      "extras": [
+        {
+          "key": "semanticId",
+          "kind": "string",
+          "stringValue": "tree.42.crown",
+          "numberValue": null,
+          "booleanValue": null,
+          "vector3Value": null
+        }
+      ],
+      "effectiveId": "tree.42.crown"
+    },
+    {
+      "semanticId": "scenery.2",
+      "localKey": "local:level:scenery.2#44",
+      "name": "scenery.2",
+      "parentIndex": null,
+      "sourceNodeIndex": 44,
+      "localPosition": {
+        "x": 16,
+        "y": 1,
+        "z": -26
+      },
+      "localRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "localScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "worldPosition": {
+        "x": 16,
+        "y": 1,
+        "z": -26
+      },
+      "worldRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "worldScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "worldBoundsMin": {
+        "x": 12.5,
+        "y": -2.4,
+        "z": -28.5
+      },
+      "worldBoundsMax": {
+        "x": 19.5,
+        "y": 1,
+        "z": -23.5
+      },
+      "assetHash": "1dd4812f6e2967e5",
+      "meshName": "scenery.2",
+      "materialNames": [
+        "Grass",
+        "Rock"
+      ],
+      "collider": {
+        "center": {
+          "x": 16,
+          "y": -0.70000005,
+          "z": -26
+        },
+        "size": {
+          "x": 7.000001,
+          "y": 3.4,
+          "z": 5
+        },
+        "orientation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "w": 1,
+          "value": {
+            "isIdentity": true
+          }
+        }
+      },
+      "isWalkable": true,
+      "hasCollision": true,
+      "role": null,
+      "interaction": null,
+      "targetRegion": null,
+      "targetPortal": null,
+      "extras": [
+        {
+          "key": "collision",
+          "kind": "boolean",
+          "stringValue": null,
+          "numberValue": null,
+          "booleanValue": true,
+          "vector3Value": null
+        },
+        {
+          "key": "navWalkable",
+          "kind": "boolean",
+          "stringValue": null,
+          "numberValue": null,
+          "booleanValue": true,
+          "vector3Value": null
+        },
+        {
+          "key": "semanticId",
+          "kind": "string",
+          "stringValue": "scenery.2",
+          "numberValue": null,
+          "booleanValue": null,
+          "vector3Value": null
+        }
+      ],
+      "effectiveId": "scenery.2"
+    },
+    {
+      "semanticId": "tree.45",
+      "localKey": "local:level:tree.45#45",
+      "name": "tree.45",
+      "parentIndex": null,
+      "sourceNodeIndex": 45,
+      "localPosition": {
+        "x": 15,
+        "y": 1,
+        "z": -26
+      },
+      "localRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "localScale": {
+        "x": 1.2,
+        "y": 1.2,
+        "z": 1.2
+      },
+      "worldPosition": {
+        "x": 15,
+        "y": 1,
+        "z": -26
+      },
+      "worldRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "worldScale": {
+        "x": 1.2,
+        "y": 1.2,
+        "z": 1.2
+      },
+      "worldBoundsMin": {
+        "x": 14.76,
+        "y": 1,
+        "z": -26.228254
+      },
+      "worldBoundsMax": {
+        "x": 15.194164,
+        "y": 2.68,
+        "z": -25.771746
+      },
+      "assetHash": "5e3d13f062a675c7",
+      "meshName": "Trunk",
+      "materialNames": [
+        "Wood"
+      ],
+      "collider": {
+        "center": {
+          "x": 14.977082,
+          "y": 1.84,
+          "z": -26
+        },
+        "size": {
+          "x": 0.4341641,
+          "y": 1.6800001,
+          "z": 0.45650718
+        },
+        "orientation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "w": 1,
+          "value": {
+            "isIdentity": true
+          }
+        }
+      },
+      "isWalkable": false,
+      "hasCollision": true,
+      "role": null,
+      "interaction": null,
+      "targetRegion": null,
+      "targetPortal": null,
+      "extras": [
+        {
+          "key": "collision",
+          "kind": "boolean",
+          "stringValue": null,
+          "numberValue": null,
+          "booleanValue": true,
+          "vector3Value": null
+        },
+        {
+          "key": "semanticId",
+          "kind": "string",
+          "stringValue": "tree.45",
+          "numberValue": null,
+          "booleanValue": null,
+          "vector3Value": null
+        }
+      ],
+      "effectiveId": "tree.45"
+    },
+    {
+      "semanticId": "tree.45.crown",
+      "localKey": "local:level:tree.45.crown#46",
+      "name": "tree.45.crown",
+      "parentIndex": null,
+      "sourceNodeIndex": 46,
+      "localPosition": {
+        "x": 15,
+        "y": 1,
+        "z": -26
+      },
+      "localRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "localScale": {
+        "x": 1.2,
+        "y": 1.2,
+        "z": 1.2
+      },
+      "worldPosition": {
+        "x": 15,
+        "y": 1,
+        "z": -26
+      },
+      "worldRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "worldScale": {
+        "x": 1.2,
+        "y": 1.2,
+        "z": 1.2
+      },
+      "worldBoundsMin": {
+        "x": 13.908808,
+        "y": 2.3200002,
+        "z": -27.26
+      },
+      "worldBoundsMax": {
+        "x": 16.091192,
+        "y": 4.84,
+        "z": -24.74
+      },
+      "assetHash": "b4f7d7759d2c03c4",
+      "meshName": "Crown",
+      "materialNames": [
+        "Leaf"
+      ],
+      "collider": null,
+      "isWalkable": false,
+      "hasCollision": false,
+      "role": null,
+      "interaction": null,
+      "targetRegion": null,
+      "targetPortal": null,
+      "extras": [
+        {
+          "key": "semanticId",
+          "kind": "string",
+          "stringValue": "tree.45.crown",
+          "numberValue": null,
+          "booleanValue": null,
+          "vector3Value": null
+        }
+      ],
+      "effectiveId": "tree.45.crown"
+    },
+    {
+      "semanticId": "scenery.3",
+      "localKey": "local:level:scenery.3#47",
+      "name": "scenery.3",
+      "parentIndex": null,
+      "sourceNodeIndex": 47,
+      "localPosition": {
+        "x": -15,
+        "y": 4,
+        "z": -44
+      },
+      "localRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "localScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "worldPosition": {
+        "x": -15,
+        "y": 4,
+        "z": -44
+      },
+      "worldRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "worldScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "worldBoundsMin": {
+        "x": -17.5,
+        "y": 0.5999999,
+        "z": -47
+      },
+      "worldBoundsMax": {
+        "x": -12.499999,
+        "y": 4,
+        "z": -41
+      },
+      "assetHash": "645fd143ca965aaf",
+      "meshName": "scenery.3",
+      "materialNames": [
+        "Grass",
+        "Rock"
+      ],
+      "collider": {
+        "center": {
+          "x": -15,
+          "y": 2.3,
+          "z": -44
+        },
+        "size": {
+          "x": 5.000001,
+          "y": 3.4,
+          "z": 6
+        },
+        "orientation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "w": 1,
+          "value": {
+            "isIdentity": true
+          }
+        }
+      },
+      "isWalkable": true,
+      "hasCollision": true,
+      "role": null,
+      "interaction": null,
+      "targetRegion": null,
+      "targetPortal": null,
+      "extras": [
+        {
+          "key": "collision",
+          "kind": "boolean",
+          "stringValue": null,
+          "numberValue": null,
+          "booleanValue": true,
+          "vector3Value": null
+        },
+        {
+          "key": "navWalkable",
+          "kind": "boolean",
+          "stringValue": null,
+          "numberValue": null,
+          "booleanValue": true,
+          "vector3Value": null
+        },
+        {
+          "key": "semanticId",
+          "kind": "string",
+          "stringValue": "scenery.3",
+          "numberValue": null,
+          "booleanValue": null,
+          "vector3Value": null
+        }
+      ],
+      "effectiveId": "scenery.3"
+    },
+    {
+      "semanticId": "tree.48",
+      "localKey": "local:level:tree.48#48",
+      "name": "tree.48",
+      "parentIndex": null,
+      "sourceNodeIndex": 48,
+      "localPosition": {
+        "x": -15,
+        "y": 4,
+        "z": -44
+      },
+      "localRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "localScale": {
+        "x": 1.1,
+        "y": 1.1,
+        "z": 1.1
+      },
+      "worldPosition": {
+        "x": -15,
+        "y": 4,
+        "z": -44
+      },
+      "worldRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "worldScale": {
+        "x": 1.1,
+        "y": 1.1,
+        "z": 1.1
+      },
+      "worldBoundsMin": {
+        "x": -15.22,
+        "y": 4,
+        "z": -44.209232
+      },
+      "worldBoundsMax": {
+        "x": -14.822016,
+        "y": 5.54,
+        "z": -43.790768
+      },
+      "assetHash": "5e3d13f062a675c7",
+      "meshName": "Trunk",
+      "materialNames": [
+        "Wood"
+      ],
+      "collider": {
+        "center": {
+          "x": -15.0210085,
+          "y": 4.77,
+          "z": -44
+        },
+        "size": {
+          "x": 0.39798376,
+          "y": 1.54,
+          "z": 0.4184649
+        },
+        "orientation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "w": 1,
+          "value": {
+            "isIdentity": true
+          }
+        }
+      },
+      "isWalkable": false,
+      "hasCollision": true,
+      "role": null,
+      "interaction": null,
+      "targetRegion": null,
+      "targetPortal": null,
+      "extras": [
+        {
+          "key": "collision",
+          "kind": "boolean",
+          "stringValue": null,
+          "numberValue": null,
+          "booleanValue": true,
+          "vector3Value": null
+        },
+        {
+          "key": "semanticId",
+          "kind": "string",
+          "stringValue": "tree.48",
+          "numberValue": null,
+          "booleanValue": null,
+          "vector3Value": null
+        }
+      ],
+      "effectiveId": "tree.48"
+    },
+    {
+      "semanticId": "tree.48.crown",
+      "localKey": "local:level:tree.48.crown#49",
+      "name": "tree.48.crown",
+      "parentIndex": null,
+      "sourceNodeIndex": 49,
+      "localPosition": {
+        "x": -15,
+        "y": 4,
+        "z": -44
+      },
+      "localRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "localScale": {
+        "x": 1.1,
+        "y": 1.1,
+        "z": 1.1
+      },
+      "worldPosition": {
+        "x": -15,
+        "y": 4,
+        "z": -44
+      },
+      "worldRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "worldScale": {
+        "x": 1.1,
+        "y": 1.1,
+        "z": 1.1
+      },
+      "worldBoundsMin": {
+        "x": -16.00026,
+        "y": 5.21,
+        "z": -45.155
+      },
+      "worldBoundsMax": {
+        "x": -13.999741,
+        "y": 7.5200005,
+        "z": -42.845
+      },
+      "assetHash": "b4f7d7759d2c03c4",
+      "meshName": "Crown",
+      "materialNames": [
+        "Leaf"
+      ],
+      "collider": null,
+      "isWalkable": false,
+      "hasCollision": false,
+      "role": null,
+      "interaction": null,
+      "targetRegion": null,
+      "targetPortal": null,
+      "extras": [
+        {
+          "key": "semanticId",
+          "kind": "string",
+          "stringValue": "tree.48.crown",
+          "numberValue": null,
+          "booleanValue": null,
+          "vector3Value": null
+        }
+      ],
+      "effectiveId": "tree.48.crown"
+    },
+    {
+      "semanticId": "scenery.4",
+      "localKey": "local:level:scenery.4#50",
+      "name": "scenery.4",
+      "parentIndex": null,
+      "sourceNodeIndex": 50,
+      "localPosition": {
+        "x": 18,
+        "y": 5,
+        "z": -58
+      },
+      "localRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "localScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "worldPosition": {
+        "x": 18,
+        "y": 5,
+        "z": -58
+      },
+      "worldRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "worldScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "worldBoundsMin": {
+        "x": 15,
+        "y": 1.5999999,
+        "z": -61
+      },
+      "worldBoundsMax": {
+        "x": 21,
+        "y": 5,
+        "z": -55
+      },
+      "assetHash": "6cac5abac7bdd4b6",
+      "meshName": "scenery.4",
+      "materialNames": [
+        "Grass",
+        "Rock"
+      ],
+      "collider": {
+        "center": {
+          "x": 18,
+          "y": 3.3,
+          "z": -58
+        },
+        "size": {
+          "x": 6.0000005,
+          "y": 3.4,
+          "z": 6
+        },
+        "orientation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "w": 1,
+          "value": {
+            "isIdentity": true
+          }
+        }
+      },
+      "isWalkable": true,
+      "hasCollision": true,
+      "role": null,
+      "interaction": null,
+      "targetRegion": null,
+      "targetPortal": null,
+      "extras": [
+        {
+          "key": "collision",
+          "kind": "boolean",
+          "stringValue": null,
+          "numberValue": null,
+          "booleanValue": true,
+          "vector3Value": null
+        },
+        {
+          "key": "navWalkable",
+          "kind": "boolean",
+          "stringValue": null,
+          "numberValue": null,
+          "booleanValue": true,
+          "vector3Value": null
+        },
+        {
+          "key": "semanticId",
+          "kind": "string",
+          "stringValue": "scenery.4",
+          "numberValue": null,
+          "booleanValue": null,
+          "vector3Value": null
+        }
+      ],
+      "effectiveId": "scenery.4"
+    },
+    {
+      "semanticId": "tree.51",
+      "localKey": "local:level:tree.51#51",
+      "name": "tree.51",
+      "parentIndex": null,
+      "sourceNodeIndex": 51,
+      "localPosition": {
+        "x": 18,
+        "y": 5,
+        "z": -58
+      },
+      "localRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "localScale": {
+        "x": 1.4,
+        "y": 1.4,
+        "z": 1.4
+      },
+      "worldPosition": {
+        "x": 18,
+        "y": 5,
+        "z": -58
+      },
+      "worldRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "worldScale": {
+        "x": 1.4,
+        "y": 1.4,
+        "z": 1.4
+      },
+      "worldBoundsMin": {
+        "x": 17.72,
+        "y": 5,
+        "z": -58.266296
+      },
+      "worldBoundsMax": {
+        "x": 18.226524,
+        "y": 6.96,
+        "z": -57.733704
+      },
+      "assetHash": "5e3d13f062a675c7",
+      "meshName": "Trunk",
+      "materialNames": [
+        "Wood"
+      ],
+      "collider": {
+        "center": {
+          "x": 17.973263,
+          "y": 5.98,
+          "z": -58
+        },
+        "size": {
+          "x": 0.50652474,
+          "y": 1.9599999,
+          "z": 0.53259164
+        },
+        "orientation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "w": 1,
+          "value": {
+            "isIdentity": true
+          }
+        }
+      },
+      "isWalkable": false,
+      "hasCollision": true,
+      "role": null,
+      "interaction": null,
+      "targetRegion": null,
+      "targetPortal": null,
+      "extras": [
+        {
+          "key": "collision",
+          "kind": "boolean",
+          "stringValue": null,
+          "numberValue": null,
+          "booleanValue": true,
+          "vector3Value": null
+        },
+        {
+          "key": "semanticId",
+          "kind": "string",
+          "stringValue": "tree.51",
+          "numberValue": null,
+          "booleanValue": null,
+          "vector3Value": null
+        }
+      ],
+      "effectiveId": "tree.51"
+    },
+    {
+      "semanticId": "tree.51.crown",
+      "localKey": "local:level:tree.51.crown#52",
+      "name": "tree.51.crown",
+      "parentIndex": null,
+      "sourceNodeIndex": 52,
+      "localPosition": {
+        "x": 18,
+        "y": 5,
+        "z": -58
+      },
+      "localRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "localScale": {
+        "x": 1.4,
+        "y": 1.4,
+        "z": 1.4
+      },
+      "worldPosition": {
+        "x": 18,
+        "y": 5,
+        "z": -58
+      },
+      "worldRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1,
+        "value": {
+          "isIdentity": true
+        }
+      },
+      "worldScale": {
+        "x": 1.4,
+        "y": 1.4,
+        "z": 1.4
+      },
+      "worldBoundsMin": {
+        "x": 16.726942,
+        "y": 6.54,
+        "z": -59.47
+      },
+      "worldBoundsMax": {
+        "x": 19.273058,
+        "y": 9.48,
+        "z": -56.53
+      },
+      "assetHash": "b4f7d7759d2c03c4",
+      "meshName": "Crown",
+      "materialNames": [
+        "Leaf"
+      ],
+      "collider": null,
+      "isWalkable": false,
+      "hasCollision": false,
+      "role": null,
+      "interaction": null,
+      "targetRegion": null,
+      "targetPortal": null,
+      "extras": [
+        {
+          "key": "semanticId",
+          "kind": "string",
+          "stringValue": "tree.51.crown",
+          "numberValue": null,
+          "booleanValue": null,
+          "vector3Value": null
+        }
+      ],
+      "effectiveId": "tree.51.crown"
+    }
+  ]
+}
