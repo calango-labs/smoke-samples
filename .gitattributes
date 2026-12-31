@@ -2,3 +2,4 @@
 *.sh text eol=lf
 *.glb binary
 samples/*/Assets/** -text
+*.png binary

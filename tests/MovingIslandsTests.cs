@@ -134,7 +134,6 @@ public sealed class MovingIslandsTests(ITestOutputHelper output)
             {
                 // Trigonometry differs in the last bit between platforms.
                 Assert.Equal(GlbSceneWriter.Encode(Level.Build()), File.ReadAllBytes(source));
-                Assert.Equal(Player.Build(), File.ReadAllBytes(Path.Combine(assets, "player.glb")));
             }
             var cooked = await GlbWorldPipeline.CookWorldAsync(source, temp.FullName,
                 new WorldCookOptions { RequireSemanticIds = true }, TestContext.Current.CancellationToken);

@@ -8,37 +8,30 @@ namespace MovingIslands.Authoring;
 /// <summary>The level layout. Ground heights are the top of each island or platform.</summary>
 internal static class Level
 {
-    private const int Grass = 0, Rock = 1, Wood = 2, Trim = 3, Leaf = 4, Gold = 5, Water = 6, Flag = 7;
+    private const int Grass = 0, Rock = 1, Wood = 2, Trim = 3, Water = 4, Kenney = 5;
 
     private static readonly MeshMaterial[] Materials =
     [
         Paint("Grass", .36f, .68f, .22f), Paint("Rock", .47f, .39f, .33f), Paint("Wood", .55f, .33f, .16f),
-        Paint("Trim", .96f, .62f, .16f), Paint("Leaf", .16f, .48f, .24f),
-        Paint("Gold", 1f, .76f, .1f) with { EmissiveRed = .35f, EmissiveGreen = .22f },
-        Paint("Water", .08f, .42f, .62f), Paint("Flag", .86f, .16f, .2f)
+        Paint("Trim", .96f, .62f, .16f), Paint("Water", .08f, .42f, .62f),
+        new("Kenney", 1, 1, 1, 1, 0, .85f) { BaseColorTextureIndex = 0 }
     ];
 
     private static readonly List<GlbSceneNodeSpec> Nodes = [];
     private static readonly List<GlbSceneMeshSpec> Meshes = [];
+    private static readonly string Source = Path.Combine(AppContext.BaseDirectory, "Source");
+    private static ImportedScene _palette = null!;
 
     public static GlbSceneSpec Build()
     {
         Nodes.Clear();
         Meshes.Clear();
-        var gem = Mesh(new Shape("Gem")
-            .Prism(Gold, 6, new(0, -.32f, 0), default, Vector3.Zero, new(.24f))
-            .Prism(Gold, 6, Vector3.Zero, new(.24f), new(0, .32f, 0), default));
-        var trunk = Mesh(new Shape("Trunk").Prism(Wood, 5, Vector3.Zero, new(.2f), new(0, 1.4f, 0), new(.13f)));
-        var crown = Mesh(new Shape("Crown")
-            .Prism(Leaf, 6, new(0, 1.1f, 0), new(1.05f), new(0, 2.3f, 0), new(.25f))
-            .Prism(Leaf, 6, new(0, 1.9f, 0), new(.75f), new(0, 3.2f, 0), default));
-        var post = Mesh(new Shape("Checkpoint")
-            .Prism(Wood, 5, Vector3.Zero, new(.08f), new(0, 1.7f, 0), new(.06f))
-            .Box(Trim, new(.05f, 1.2f, -.03f), new(.75f, 1.65f, .03f)));
-        var flag = Mesh(new Shape("Goal")
-            .Prism(Rock, 8, Vector3.Zero, new(1f), new(0, .12f, 0), new(.9f))
-            .Prism(Wood, 6, new(0, .12f, 0), new(.1f), new(0, 3.6f, 0), new(.07f))
-            .Box(Flag, new(.06f, 2.5f, -.04f), new(1.6f, 3.5f, .04f)));
+        var gem = Import("jewel");
+        var trunk = Mesh(new Shape("Trunk").Box(Wood, new(-.2f, 0, -.2f), new(.2f, 2, .2f)));
+        int[] trees = [Import("tree-pine"), Import("tree-pine-small")];
+        int[] plants = [Import("grass"), Import("flowers"), Import("mushrooms"), Import("rocks")];
+        var post = Import("sign");
+        var flag = Import("flag");
 
         Node("water", Mesh(new Shape("Water").Box(Water, new(-160, -.5f, -160), new(160, 0, 160))), new(0, -7, -30));
         Node("rules", null, new(0, -5, 0), Number("checkpointRadius", 2.5));
@@ -68,7 +61,7 @@ internal static class Level
         Platform("platform.shuttle", new(-4, 7, -51.4f), new(3.2f, 3.2f), travel: new(8, 0, 0), period: 8);
         Gem(new(0, 8, -51.4f));
         Island("island.goal", new(0, 7, -59), new(9, 9));
-        Node("goal", flag, new(0, 7, -60), Text("role", "goal"), Number("radius", 1.8));
+        Node("goal", flag, new(0, 7, -60), 4, Text("role", "goal"), Number("radius", 1.8));
 
         Tree(new(-3, 0, -2.6f), 1); Tree(new(3.1f, 0, .5f), .8f); Tree(new(-3, 0, 2.8f), .7f);
         Tree(new(2.6f, 0, -21.8f), .9f); Tree(new(2.6f, 7, -40), 1); Tree(new(-2.5f, 7, -40.4f), .75f);
@@ -78,19 +71,35 @@ internal static class Level
         Island("scenery.3", new(-15, 4, -44), new(5, 6)); Tree(new(-15, 4, -44), 1.1f);
         Island("scenery.4", new(18, 5, -58), new(6, 6)); Tree(new(18, 5, -58), 1.4f);
 
-        return new("Moving Islands", [.. Nodes], [.. Meshes], Materials);
+        Plants(new(0, 0, 0), new(8, 8), 11); Plants(new(0, 0, -20), new(7, 6), 9); Plants(new(0, 2.1f, -28.5f), new(6, 4.5f), 7);
+        Plants(new(0, 7, -38), new(7, 7), 9); Plants(new(0, 7, -59), new(9, 9), 13);
+
+        return new("Moving Islands", [.. Nodes], [.. Meshes], Materials, _palette.Images.ToArray(), _palette.Textures.ToArray());
 
         void Tree(Vector3 at, float scale)
         {
             var id = $"tree.{Nodes.Count}";
-            Node(id, trunk, at, scale, Flagged("collision"));
-            Node(id + ".crown", crown, at, scale);
+            Node(id, trees[Nodes.Count % 2], at, scale * 1.7f);
+            // Only the trunk blocks the way.
+            Node(id + ".trunk", trunk, at, scale, Flagged("collision"), ImportedExtraProperty.FromBoolean("visible", false));
         }
-        void Gem(Vector3 at) => Node($"gem.{Count("gem.") + 1}", gem, at, Text("role", "gem"));
+        void Plants(Vector3 top, Vector2 size, int count)
+        {
+            // Around the rim, where they do not hide the path.
+            for (int i = 0; i < count; i++)
+            {
+                var angle = MathF.Tau * (i + .3f) / count;
+                var rim = new Vector2(MathF.Cos(angle), MathF.Sin(angle));
+                rim *= .43f / MathF.Max(MathF.Abs(rim.X), MathF.Abs(rim.Y));
+                if (MathF.Abs(rim.X * size.X) < 1.2f) continue;
+                Node($"plant.{Nodes.Count}", plants[i % plants.Length], top + new Vector3(rim.X * size.X, 0, rim.Y * size.Y), 1.3f);
+            }
+        }
+        void Gem(Vector3 at) => Node($"gem.{Count("gem.") + 1}", gem, at, 1.6f, Text("role", "gem"));
         void Checkpoint(int number, Vector3 at)
         {
             Marker($"checkpoint.{number}", "checkpoint", at);
-            Node($"checkpoint.{number}.post", post, at + new Vector3(at.X > 0 ? .7f : -.7f, 0, 0));
+            Node($"checkpoint.{number}.post", post, at + new Vector3(at.X > 0 ? .7f : -.7f, 0, 0), 2);
         }
     }
 
@@ -125,6 +134,18 @@ internal static class Level
     private static int Mesh(Shape shape)
     {
         Meshes.Add(shape.ToMesh());
+        return Meshes.Count - 1;
+    }
+
+    /// <summary>Reads a Kenney model. They all share one palette texture.</summary>
+    private static int Import(string model)
+    {
+        var file = new Glb(Path.Combine(Source, model + ".glb"));
+        file.EmbedImage(Path.Combine(Source, "colormap.png"));
+        _palette = GlbMeshImporter.LoadScene(file.ToArray(), model);
+        var mesh = _palette.CreatePreviewMesh();
+        Meshes.Add(new(model, mesh.Vertices.ToArray(), mesh.Indices.ToArray(),
+            [.. mesh.Primitives.ToArray().Select(static p => p with { MaterialIndex = Kenney })]));
         return Meshes.Count - 1;
     }
 

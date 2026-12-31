@@ -17,6 +17,8 @@ internal class Islands : Game
 {
     internal const string Title = "Moving Islands   |   WASD move   Space jump, again in the air   Arrows look   R restart   Esc exit";
     private const float RunSpeed = 5f;
+    // Metres the feet cover in one loop of each clip.
+    private const float WalkStride = .55f, RunStride = 1.9f;
     private const float GemReach = 1.1f;
 
     internal static readonly CharacterControllerSettings PlayerSettings = new()
@@ -86,7 +88,7 @@ internal class Islands : Game
 
         Body = new(_world, _settings, _checkpoints[0]);
         var locomotion = new LocomotionBlend(model.Skeleton,
-            [new(model.GetClip("Idle"), 0), new(model.GetClip("Walk"), 1.6f), new(model.GetClip("Run"), 3f)], 1.6f, .1f);
+            [new(model.GetClip("Idle"), 0), new(model.GetClip("Walk"), WalkStride), new(model.GetClip("Run"), RunStride)], 2.2f, .1f);
         _avatar = new(Scene, new CharacterAnimationSet(model, locomotion, model.GetClip("Jump")), _checkpoints[0]);
         _bars = new ViewportOverlayRectangle[_gems.Count];
         Restart();
@@ -190,7 +192,7 @@ internal class Islands : Game
     }
 
     private void PaintBar(int i) => _bars[i] = new(new Vector4(24 + i * 40, 24, 32, 12),
-        i < Gems ? new(1, .78f, .15f, 1) : new(.1f, .17f, .26f, 1));
+        i < Gems ? new(.36f, .55f, 1, 1) : new(.1f, .17f, .26f, 1));
 
     public override Camera3D GetViewCamera() => _view.Camera;
 

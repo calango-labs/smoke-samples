@@ -6,6 +6,7 @@
     <ProjectReference Include="$(SmokeAuthoringProject)" />
   </ItemGroup>
   <ItemGroup>
+    <Content Include="Source/**" CopyToOutputDirectory="PreserveNewest" />
     <InternalsVisibleTo Include="Smoke.Samples.Tests" />
   </ItemGroup>
 </Project>
