@@ -8,5 +8,6 @@
   <ItemGroup>
     <Content Include="Source/**" CopyToOutputDirectory="PreserveNewest" />
     <InternalsVisibleTo Include="Smoke.Samples.Tests" />
+    <InternalsVisibleTo Include="Kart.Authoring" />
   </ItemGroup>
 </Project>

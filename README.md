@@ -7,6 +7,7 @@ Official C# examples for [Smoke Engine](https://github.com/calango-labs/smoke-en
 | Example | What to look for |
 | --- | --- |
 | [Beacon Run](samples/BeaconRun/README.md) | Fly through three targets with a follow camera and progress HUD. |
+| [Kart](samples/Kart/README.md) | Race three laps against the ghost of your best one, and drift for a boost. The circuit is a GLB file. |
 | [Moving Islands](samples/MovingIslands/README.md) | Finish a low poly course with moving platforms, a double jump and an animated character. The level and character are GLB files. |
 | [Third Person](samples/ThirdPerson/README.md) | Walk a physics course with a collision-aware camera, crouching and landing effects. |
 
@@ -40,6 +41,7 @@ Close one window before launching the next.
 dotnet run --project samples/BeaconRun -c Release
 dotnet run --project samples/ThirdPerson -c Release
 dotnet run --project samples/MovingIslands -c Release
+dotnet run --project samples/Kart -c Release
 ```
 
 ## Use a local engine checkout
