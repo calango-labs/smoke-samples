@@ -46,3 +46,5 @@ jobs:
         run: dotnet publish samples/ThirdPerson -c Release -r win-x64
       - if: runner.os == 'Windows'
         run: dotnet publish samples/MovingIslands -c Release -r win-x64
+      - if: runner.os == 'Windows'
+        run: dotnet publish samples/Kart -c Release -r win-x64

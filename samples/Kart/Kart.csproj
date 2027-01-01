@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <IsAotCompatible>true</IsAotCompatible>
+    <PublishAot>true</PublishAot>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="$(SmokeProject)" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Assets/circuit/**" CopyToOutputDirectory="PreserveNewest" />
+    <InternalsVisibleTo Include="Smoke.Samples.Tests" />
+  </ItemGroup>
+</Project>

@@ -1,7 +1,9 @@
 <Solution>
   <Project Path="samples/BeaconRun/BeaconRun.csproj" />
+  <Project Path="samples/Kart/Kart.csproj" />
   <Project Path="samples/MovingIslands/MovingIslands.csproj" />
   <Project Path="samples/ThirdPerson/ThirdPerson.csproj" />
   <Project Path="tests/Smoke.Samples.Tests.csproj" />
+  <Project Path="tools/Kart.Authoring/Kart.Authoring.csproj" />
   <Project Path="tools/MovingIslands.Authoring/MovingIslands.Authoring.csproj" />
 </Solution>

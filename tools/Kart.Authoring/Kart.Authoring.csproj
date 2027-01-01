@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="$(SmokeAuthoringProject)" />
+    <ProjectReference Include="$(SmokeProject)" />
+    <!-- Lends the GLB and shape helpers and the Kenney platformer models. -->
+    <ProjectReference Include="../MovingIslands.Authoring/MovingIslands.Authoring.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Source/**" CopyToOutputDirectory="PreserveNewest" />
+    <InternalsVisibleTo Include="Smoke.Samples.Tests" />
+  </ItemGroup>
+</Project>
