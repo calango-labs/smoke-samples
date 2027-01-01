@@ -9,6 +9,7 @@ Race three laps against your own ghost. Hold a drift longer for a longer boost: 
 ## How it works
 
 - [KartRace](KartRace.cs) holds the rules and the tuning. In each fixed step `VehicleDrift` applies the tire, drift and boost forces, the physics world steps, and the lap rules follow.
+- [VehicleDrift](VehicleDrift.cs) is the drift and its charged boost, built on the public `VehicleController` and `PhysicsWorld`. [VehicleDriftSettings](VehicleDriftSettings.cs) holds its tuning.
 - [LapRules](LapRules.cs) counts laps with `CourseProgress`, which follows the kart along the centreline. Driving back and forth over the line counts nothing.
 - `PoseTrackRecorder` records each lap and `PoseTrack` replays the best one.
 - `VehicleChaseCamera` looks along the travel, so a drift shows the side of the kart.
