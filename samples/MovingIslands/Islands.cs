@@ -60,7 +60,7 @@ internal class Islands : Game
     {
         var assets = Path.Combine(AppContext.BaseDirectory, "Assets");
         var level = await AuthoredWorld.LoadAsync(Path.Combine(assets, "world", CookedWorldIndex.FileName), cancellationToken);
-        var model = SkinnedModelAuthoring.LoadGlb(Path.Combine(assets, "player.glb"));
+        var model = SkinnedModelAsset.LoadCooked(Path.Combine(assets, "player.smchar"));
 
         _world = new(new(0, -20, 0), workerThreadCount: 1);
         var platforms = new List<CookedRegionEntity>();

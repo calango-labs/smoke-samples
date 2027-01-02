@@ -11,6 +11,9 @@ GlbSceneWriter.Write(level, Level.Build());
 if (args.Length > 0)
     File.WriteAllBytes(Path.Combine(output, "player.glb"), Player.Build(args[0]));
 
+var player = Smoke.Assets.SkinnedModelAuthoring.LoadGlb(Path.Combine(output, "player.glb"));
+await player.WriteCookedAsync(Path.Combine(output, "player.smchar"), CancellationToken.None);
+
 // Cooking keeps the files of earlier versions.
 var world = Path.Combine(output, "world");
 if (Directory.Exists(world))

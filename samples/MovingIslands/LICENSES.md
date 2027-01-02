@@ -10,6 +10,7 @@ The third-party models are [CC0 1.0](https://creativecommons.org/publicdomain/ze
 
 | File in this repository | Contents | License | Size |
 | --- | --- | --- | --- |
+| `Assets/player.smchar` | Cooked KayKit ranger and four clips | CC0 1.0 | 286 KiB |
 | `Assets/player.glb` | The KayKit ranger with the four clips, scaled to 0.7 | CC0 1.0 | 580 KB |
 | `tools/MovingIslands.Authoring/Source` | Unchanged Kenney models and palette | CC0 1.0 | 134 KB |
 | `Assets/level.glb` and `Assets/world` | Islands, platforms and layout by Calango Labs with the Kenney models | [MIT](../../LICENSE), models CC0 1.0 | 663 KB |

@@ -3,11 +3,12 @@
     <OutputType>Exe</OutputType>
   </PropertyGroup>
   <ItemGroup>
-    <ProjectReference Include="$(SmokeAuthoringProject)" />
+    <PackageReference Include="Calango.Smoke" />
   </ItemGroup>
   <ItemGroup>
     <Content Include="Source/**" CopyToOutputDirectory="PreserveNewest" />
     <InternalsVisibleTo Include="Smoke.Samples.Tests" />
     <InternalsVisibleTo Include="Kart.Authoring" />
   </ItemGroup>
+  <Import Project="../Authoring.props" />
 </Project>

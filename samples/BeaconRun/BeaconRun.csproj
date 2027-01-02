@@ -5,6 +5,6 @@
     <PublishAot>true</PublishAot>
   </PropertyGroup>
   <ItemGroup>
-    <ProjectReference Include="$(SmokeProject)" />
+    <PackageReference Include="Calango.Smoke" />
   </ItemGroup>
 </Project>

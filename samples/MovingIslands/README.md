@@ -12,7 +12,7 @@ Ride the ferry, reach the higher ledge with the second jump, take the lift, cros
 - [MovingPlatform](MovingPlatform.cs) reads its path from the level and drives a kinematic body. In each fixed step the platforms go first, then the character, then the physics world.
 - `CoyoteTime` accepts a jump just after an edge. `MaxAirJumps` allows the second one.
 - [FollowView](FollowView.cs) is a camera that stops short of geometry.
-- `AnimatedCharacter` blends the idle, walk, run and jump clips of the character GLB.
+- `AnimatedCharacter` blends the idle, walk, run and jump clips from `Assets/player.smchar`.
 
 ## Change the level
 
@@ -25,7 +25,7 @@ Ride the ferry, reach the higher ledge with the second jump, take the lift, cros
 | `role` = `platform` | Moves by `travel` (metres) and back every `period` (seconds), offset by `phase`, or turns by `spin` (degrees per second) |
 | `radius`, `checkpointRadius` | Reach of the goal and the checkpoints |
 
-The height of `rules` is where a fall ends. The level is generated from [Level.cs](../../tools/MovingIslands.Authoring/Level.cs) and the Kenney models next to it. After a change, run this from the repository root. It also cooks the level into `Assets/world`.
+The height of `rules` is where a fall ends. The level is generated from [Level.cs](../../tools/MovingIslands.Authoring/Level.cs) and the Kenney models next to it. After a change, run this from the repository root. It cooks the level into `Assets/world` and converts `Assets/player.glb` to `Assets/player.smchar`.
 
 ```powershell
 dotnet run --project tools/MovingIslands.Authoring -c Release
@@ -35,4 +35,4 @@ To build `player.glb` again, unpack KayKit Adventurers 2.0 and KayKit Character 
 
 ## Limits
 
-The character loads from GLB through `Smoke.Assets.Authoring`, because the engine has no cooked character format yet. There is no sound. The characters, plants, gems, sign and flag are CC0 models by Kay Lousberg and Kenney. See [LICENSES](LICENSES.md).
+There is no sound. The characters, plants, gems, sign and flag are CC0 models by Kay Lousberg and Kenney. See [LICENSES](LICENSES.md).

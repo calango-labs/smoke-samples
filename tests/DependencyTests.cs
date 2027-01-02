@@ -7,8 +7,10 @@ public sealed class DependencyTests
 {
     [Theory]
     [InlineData("BeaconRun")]
+    [InlineData("Kart")]
+    [InlineData("MovingIslands")]
     [InlineData("ThirdPerson")]
-    public void SampleReferencesOnlyThePublicEntryProject(string sample)
+    public void SampleReferencesOnlyThePublicPackage(string sample)
     {
         var root = new DirectoryInfo(AppContext.BaseDirectory);
         while (root != null && !File.Exists(Path.Combine(root.FullName, "smoke-samples.slnx")))
@@ -16,9 +18,10 @@ public sealed class DependencyTests
 
         Assert.NotNull(root);
         var project = XDocument.Load(Path.Combine(root.FullName, "samples", sample, sample + ".csproj"));
-        var reference = Assert.Single(project.Descendants("ProjectReference"));
-        Assert.Equal("$(SmokeProject)", reference.Attribute("Include")?.Value);
+        Assert.Empty(project.Descendants("ProjectReference"));
+        var reference = Assert.Single(project.Descendants("PackageReference"));
+        Assert.Equal("Calango.Smoke", reference.Attribute("Include")?.Value);
         Assert.DoesNotContain(project.Descendants("PackageReference"),
-            package => package.Attribute("Include")?.Value == "Smoke.Testing");
+            package => package.Attribute("Include")?.Value is "Smoke.Testing" or "Calango.Smoke.Testing");
     }
 }
