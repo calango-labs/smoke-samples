@@ -138,16 +138,12 @@ public sealed class MovingIslandsTests(ITestOutputHelper output)
             var cooked = await GlbWorldPipeline.CookWorldAsync(source, temp.FullName,
                 new WorldCookOptions { RequireSemanticIds = true }, TestContext.Current.CancellationToken);
             Assert.True(cooked.Published);
-            Assert.Equal(Files(Path.Combine(assets, "world")), Files(temp.FullName));
+            CookedWorldAssert.Matches(Path.Combine(assets, "world"), temp.FullName);
         }
         finally
         {
             temp.Delete(true);
         }
-
-        // Region and asset names contain the hash of their content.
-        static string[] Files(string folder) => [.. Directory.EnumerateFiles(folder, "*", SearchOption.AllDirectories)
-            .Select(file => Path.GetRelativePath(folder, file).Replace('\\', '/')).Order(StringComparer.Ordinal)];
     }
 
     /// <summary>Plays with the keyboard events and fixed steps of the real window.</summary>

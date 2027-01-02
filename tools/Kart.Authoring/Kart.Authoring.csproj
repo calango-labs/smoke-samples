@@ -3,8 +3,7 @@
     <OutputType>Exe</OutputType>
   </PropertyGroup>
   <ItemGroup>
-    <ProjectReference Include="$(SmokeAuthoringProject)" />
-    <ProjectReference Include="$(SmokeProject)" />
+    <PackageReference Include="Calango.Smoke" />
     <!-- Lends the GLB and shape helpers and the Kenney platformer models. -->
     <ProjectReference Include="../MovingIslands.Authoring/MovingIslands.Authoring.csproj" />
   </ItemGroup>
@@ -12,4 +11,5 @@
     <Content Include="Source/**" CopyToOutputDirectory="PreserveNewest" />
     <InternalsVisibleTo Include="Smoke.Samples.Tests" />
   </ItemGroup>
+  <Import Project="../Authoring.props" />
 </Project>

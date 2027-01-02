@@ -144,16 +144,12 @@ public sealed class KartTests(ITestOutputHelper output)
             var cooked = await GlbWorldPipeline.CookWorldAsync(source, temp.FullName,
                 new WorldCookOptions { RequireSemanticIds = true }, TestContext.Current.CancellationToken);
             Assert.True(cooked.Published);
-            Assert.Equal(Files(Path.Combine(assets, "circuit")), Files(temp.FullName));
+            CookedWorldAssert.Matches(Path.Combine(assets, "circuit"), temp.FullName);
         }
         finally
         {
             temp.Delete(true);
         }
-
-        // Region and asset names contain the hash of their content.
-        static string[] Files(string folder) => [.. Directory.EnumerateFiles(folder, "*", SearchOption.AllDirectories)
-            .Select(file => Path.GetRelativePath(folder, file).Replace('\\', '/')).Order(StringComparer.Ordinal)];
     }
 
     /// <summary>Drives with the keyboard events and fixed steps of the real window.</summary>

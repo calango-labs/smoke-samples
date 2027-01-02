@@ -5,7 +5,7 @@
     <PublishAot>true</PublishAot>
   </PropertyGroup>
   <ItemGroup>
-    <ProjectReference Include="$(SmokeProject)" />
+    <PackageReference Include="Calango.Smoke" />
   </ItemGroup>
   <ItemGroup>
     <InternalsVisibleTo Include="Smoke.Samples.Tests" />

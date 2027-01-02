@@ -1,0 +1,9 @@
+<Project>
+  <!-- The CLI ships the GLB importer separately from the runtime package. -->
+  <ItemGroup>
+    <PackageDownload Include="Calango.Smoke.Cli" Version="[$(SmokeVersion)]" />
+    <Reference Include="Smoke.Assets.Authoring">
+      <HintPath>$(NuGetPackageRoot)/calango.smoke.cli/$(SmokeVersion)/tools/net11.0/any/Smoke.Assets.Authoring.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>

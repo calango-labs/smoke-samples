@@ -8,7 +8,7 @@ Official C# examples for [Smoke Engine](https://github.com/calango-labs/smoke-en
 | --- | --- |
 | [Beacon Run](samples/BeaconRun/README.md) | Fly through three targets with a follow camera and progress HUD. |
 | [Kart](samples/Kart/README.md) | Race three laps against the ghost of your best one, and drift for a boost. The circuit is a GLB file. |
-| [Moving Islands](samples/MovingIslands/README.md) | Finish a low poly course with moving platforms, a double jump and an animated character. The level and character are GLB files. |
+| [Moving Islands](samples/MovingIslands/README.md) | Finish a low poly course with moving platforms, a double jump and an animated character. The game loads a cooked world and a `.smchar` character. |
 | [Third Person](samples/ThirdPerson/README.md) | Walk a physics course with a collision-aware camera, crouching and landing effects. |
 
 ## Requirements
@@ -17,12 +17,12 @@ Install Git and the .NET 11 SDK matching [global.json](global.json). Use Windows
 
 ## Getting started
 
-Use PowerShell 7 in a fresh parent folder. Setup creates a sibling checkout at the [compatible engine revision](eng/smoke-engine.version). If the directory already exists, it reports the current state and leaves your work untouched.
+Clone this repository and restore the pinned `Calango.Smoke` 0.2.0 package from NuGet (configured in [Directory.Packages.props](Directory.Packages.props)).
 
 ```powershell
 git clone https://github.com/calango-labs/smoke-samples.git
 cd smoke-samples
-./eng/setup.ps1
+dotnet restore smoke-samples.slnx
 ```
 
 ## Build and test
@@ -44,17 +44,7 @@ dotnet run --project samples/MovingIslands -c Release
 dotnet run --project samples/Kart -c Release
 ```
 
-## Use a local engine checkout
-
-To use an existing checkout anywhere, skip setup and set the environment variable for this shell or override a single build.
-
-```powershell
-$env:SmokeEngineRoot = 'D:/dev/Smoke Engine'
-dotnet build smoke-samples.slnx -c Release
-dotnet build smoke-samples.slnx -c Release "-p:SmokeEngineRoot=../engine candidate"
-```
-
-Relative overrides resolve from this repository root. The default is `../smoke-engine`. Builds use local project references and never fetch or switch engine revisions. See [development](docs/development.md) for version updates, troubleshooting, publishing and adding examples.
+See [development](docs/development.md) for version updates, troubleshooting, publishing and adding examples.
 
 ## Add an example
 
